@@ -1,0 +1,17 @@
+# Temporal Dynamic Configuration for TruthLayer
+# Development environment settings
+
+# Frontend settings
+frontend.enableClientVersionCheck:
+  - value: true
+    constraints: {}
+
+# History settings
+history.MaximumSignalNameLength:
+  - value: 1000
+    constraints: {}
+
+# System settings
+system.forceSearchAttributesCacheRefreshOnRead:
+  - value: true
+    constraints: {}

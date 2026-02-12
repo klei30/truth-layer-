@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthLayer - Full API Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5a67d8;
+            --success: #48bb78;
+            --warning: #ed8936;
+            --danger: #f56565;
+            --bg: #1a202c;
+            --card: #2d3748;
+            --text: #e2e8f0;
+            --text-muted: #a0aec0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary), #764ba2);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        .status-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .status-card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .status-card .icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .status-card .label {
+            color: var(--text-muted);
+            font-size: 0.9em;
+        }
+
+        .status-card .value {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .status-online {
+            color: var(--success);
+        }
+
+        .status-offline {
+            color: var(--danger);
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 1000px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-muted);
+            font-size: 0.9em;
+        }
+
+        textarea,
+        input,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #4a5568;
+            border-radius: 8px;
+            background: #1a202c;
+            color: var(--text);
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus,
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .result-box {
+            background: #1a202c;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            min-height: 100px;
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+            word-break: break-all;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .badge-success {
+            background: var(--success);
+            color: #1a202c;
+        }
+
+        .badge-warning {
+            background: var(--warning);
+            color: #1a202c;
+        }
+
+        .badge-danger {
+            background: var(--danger);
+            color: white;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .metric {
+            background: #1a202c;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .metric-label {
+            font-size: 0.8em;
+            color: var(--text-muted);
+            margin-top: 5px;
+        }
+
+        .evidence-item {
+            background: #1a202c;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 10px;
+            border-left: 3px solid var(--primary);
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+        }
+
+        .loading.active {
+            display: block;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid var(--text-muted);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .quick-claims {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .quick-claim {
+            background: #4a5568;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .quick-claim:hover {
+            background: var(--primary);
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #4a5568;
+            padding-bottom: 10px;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 1em;
+            border-radius: 8px 8px 0 0;
+            transition: all 0.3s;
+        }
+
+        .tab.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .tab:hover:not(.active) {
+            background: #4a5568;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>🛡️ TruthLayer API Demo</h1>
+        <p>Comprehensive Testing Interface for All API Endpoints</p>
+    </div>
+
+    <div class="container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-card">
+                <div class="icon">🏥</div>
+                <div class="label">API Status</div>
+                <div class="value" id="apiStatus">Checking...</div>
+            </div>
+            <div class="status-card">
+                <div class="icon">🗄️</div>
+                <div class="label">Database</div>
+                <div class="value" id="dbStatus">Checking...</div>
+            </div>
+            <div class="status-card">
+                <div class="icon">⚡</div>
+                <div class="label">Temporal</div>
+                <div class="value" id="temporalStatus">Checking...</div>
+            </div>
+            <div class="status-card">
+                <div class="icon">📊</div>
+                <div class="label">Facts in DB</div>
+                <div class="value" id="factsCount">-</div>
+            </div>
+        </div>
+
+        <div class="main-grid">
+            <!-- Left Column: Certification -->
+            <div>
+                <div class="card">
+                    <h2>🔍 Claim Verification</h2>
+
+                    <div class="quick-claims">
+                        <span class="quick-claim"
+                            onclick="setQuickClaim('The maximum daily dose of ibuprofen is 3200mg for adults')">Ibuprofen
+                            Dosage ✅</span>
+                        <span class="quick-claim"
+                            onclick="setQuickClaim('Aspirin can cause fatal reactions in some patients')">Aspirin
+                            Warning ⚠️</span>
+                        <span class="quick-claim"
+                            onclick="setQuickClaim('Magical unicorn medicine cures all diseases')">Fake Claim ❌</span>
+                        <span class="quick-claim"
+                            onclick="setQuickClaim('Metformin is used to treat type 2 diabetes')">Metformin ✅</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Claim to Verify</label>
+                        <textarea id="claimInput"
+                            placeholder="Enter an AI-generated medical claim...">The maximum daily dose of ibuprofen is 3200mg for adults</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Domain</label>
+                        <select id="domainSelect">
+                            <option value="pharma">Pharmaceutical</option>
+                            <option value="medical">Medical</option>
+                            <option value="legal">Legal</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="verifyClaim()">
+                        🔍 Verify Claim
+                    </button>
+                    <button class="btn btn-primary" onclick="verifyAsync()" style="margin-left: 10px;">
+                        ⚡ Async Verify
+                    </button>
+
+                    <div id="certifyLoading" class="loading">
+                        <div class="spinner"></div>
+                        <p>Verifying claim against FDA database...</p>
+                    </div>
+
+                    <div id="certifyResult"></div>
+                </div>
+
+                <!-- Certificate Lookup -->
+                <div class="card">
+                    <h2>📜 Certificate Lookup</h2>
+
+                    <div class="form-group">
+                        <label>Certificate ID</label>
+                        <input type="text" id="certIdInput" placeholder="e.g., TL-PHARMA-20260121-F2EA8A45">
+                        <p style="font-size: 0.8em; color: var(--text-muted); margin-top: 5px;">
+                            Sample IDs: TL-PHARMA-20260121-F2EA8A45, TL-PHARMA-20260121-BE8985A3
+                        </p>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="lookupCertificate()">
+                        🔎 Lookup Certificate
+                    </button>
+
+                    <div id="certLookupResult" class="result-box" style="display: none;"></div>
+                </div>
+
+                <!-- Proof Verification -->
+                <div class="card">
+                    <h2>🔐 Proof Verification</h2>
+
+                    <div class="form-group">
+                        <label>Certificate ID</label>
+                        <input type="text" id="proofCertIdInput" placeholder="e.g., TL-PHARMA-20260121-F2EA8A45">
+                        <p style="font-size: 0.8em; color: var(--text-muted); margin-top: 5px;">
+                            Enter any certificate ID to verify its cryptographic proof
+                        </p>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="verifyProof()">
+                        🔐 Verify Proof
+                    </button>
+
+                    <div id="proofResult" class="result-box" style="display: none;"></div>
+                </div>
+
+                <!-- Batch Certification -->
+                <div class="card">
+                    <h2>📦 Batch Certification</h2>
+
+                    <div class="form-group">
+                        <label>Claims (one per line)</label>
+                        <textarea id="batchClaimsInput" rows="6" placeholder="Enter multiple claims, one per line:
+Aspirin helps reduce pain
+Ibuprofen reduces fever
+Acetaminophen can temporarily relieve minor aches and pains"></textarea>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="certifyBatch()">
+                        📦 Process Batch
+                    </button>
+
+                    <div id="batchResult" class="result-box" style="display: none;"></div>
+                </div>
+
+                <!-- Audit Statistics -->
+                <div class="card">
+                    <h2>📊 Audit Statistics</h2>
+
+                    <button class="btn btn-primary" onclick="getAuditStats()">
+                        📊 Get Audit Stats
+                    </button>
+
+                    <div id="auditResult" class="result-box" style="display: none;"></div>
+                </div>
+
+                <!-- Webhook Registration -->
+                <div class="card">
+                    <h2>🪝 Webhook Registration</h2>
+
+                    <div class="form-group">
+                        <label>Webhook URL</label>
+                        <input type="url" id="webhookUrlInput" placeholder="https://your-app.com/webhook">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Secret (optional)</label>
+                        <input type="text" id="webhookSecretInput" placeholder="webhook-secret-123">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Events</label>
+                        <select id="webhookEventsSelect" multiple>
+                            <option value="certification.certified">Certification Certified</option>
+                            <option value="certification.rejected">Certification Rejected</option>
+                            <option value="certification.pending_review">Pending Review</option>
+                            <option value="expert_review.completed">Expert Review Completed</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="registerWebhook()">
+                        🪝 Register Webhook
+                    </button>
+
+                    <div id="webhookResult" class="result-box" style="display: none;"></div>
+                </div>
+
+                    <button class="btn btn-primary" onclick="lookupCertificate()">
+                        🔎 Lookup Certificate
+                    </button>
+
+                    <div id="certLookupResult" class="result-box" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Right Column: Other Endpoints -->
+            <div>
+                <!-- Raw API Testing -->
+                <div class="card">
+                    <h2>🛠️ Raw API Testing</h2>
+
+                    <div class="tabs">
+                        <button class="tab active" onclick="switchTab('health')">Health</button>
+                        <button class="tab" onclick="switchTab('audit')">Audit</button>
+                        <button class="tab" onclick="switchTab('pending')">Pending</button>
+                        <button class="tab" onclick="switchTab('temporal')">Temporal</button>
+                        <button class="tab" onclick="switchTab('custom')">Custom</button>
+                    </div>
+
+                    <div id="tab-health">
+                        <button class="btn btn-primary" onclick="callEndpoint('/v1/health', 'GET')">
+                            📊 Check Health
+                        </button>
+                    </div>
+
+                    <div id="tab-audit" style="display: none;">
+                        <button class="btn btn-primary" onclick="callEndpoint('/v1/audit/stats', 'GET')">
+                            📊 Get Audit Statistics
+                        </button>
+                        <p style="font-size: 0.8em; color: var(--text-muted); margin-top: 10px;">
+                            View comprehensive audit logs, certificate counts, and recent activity.
+                        </p>
+                    </div>
+
+                    <div id="tab-pending" style="display: none;">
+                        <button class="btn btn-primary" onclick="callEndpoint('/v1/verify/pending', 'GET')">
+                            ⏳ Get Pending Reviews
+                        </button>
+                        <p style="font-size: 0.8em; color: var(--text-muted); margin-top: 10px;">
+                            See claims awaiting expert review in the system.
+                        </p>
+                    </div>
+
+                    <div id="tab-temporal" style="display: none;">
+                        <button class="btn btn-primary" onclick="callEndpoint('/v1/system/temporal-status', 'GET')">
+                            ⚙️ Check Temporal Status
+                        </button>
+                        <p style="font-size: 0.8em; color: var(--text-muted); margin-top: 10px;">
+                            Check async workflow engine status and active processes.
+                        </p>
+                    </div>
+
+                    <div id="tab-custom" style="display: none;">
+                        <div class="form-group">
+                            <label>Endpoint</label>
+                            <input type="text" id="customEndpoint" placeholder="/v1/..." value="/v1/health">
+                        </div>
+                        <div class="form-group">
+                            <label>Method</label>
+                            <select id="customMethod">
+                                <option value="GET">GET</option>
+                                <option value="POST">POST</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Body (JSON, for POST)</label>
+                            <textarea id="customBody" placeholder='{"key": "value"}'></textarea>
+                        </div>
+                        <button class="btn btn-primary" onclick="callCustomEndpoint()">
+                            🚀 Send Request
+                        </button>
+                    </div>
+
+                    <div id="apiResult" class="result-box">Response will appear here...</div>
+                </div>
+
+                <!-- API Documentation -->
+                <div class="card">
+                    <h2>📚 All Available Endpoints</h2>
+                    <div style="font-family: monospace; font-size: 0.9em;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                            <div>
+                                <p><span class="badge badge-success">GET</span> <code>/v1/health</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-warning">POST</span> <code>/v1/certify</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-warning">POST</span> <code>/v1/certify/batch</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-warning">POST</span> <code>/v1/verify/async</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-success">GET</span> <code>/v1/certificates/{id}</code></p>
+                            </div>
+                            <div>
+                                <p><span class="badge badge-success">GET</span> <code>/v1/proofs/{id}</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-success">GET</span> <code>/v1/audit/stats</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-success">GET</span> <code>/v1/verify/pending</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-warning">POST</span> <code>/v1/webhooks/register</code></p>
+                                <p style="margin-top: 10px;"><span class="badge badge-success">GET</span> <code>/v1/system/temporal-status</code></p>
+                            </div>
+                        </div>
+                        <p style="margin-top: 15px;"><a href="/docs" target="_blank" style="color: var(--primary);"><strong>📖 View Full API Docs (Swagger)</strong></a></p>
+                        <p style="margin-top: 5px; font-size: 0.8em; color: var(--text-muted);">All endpoints above are now available in this demo UI!</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8001';  // API on port 8001
+        const API_KEY = 'tl-dev-key-2026';  // API key for requests
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            checkHealth();
+            checkTemporalStatus();
+            checkFactsCount();
+        });
+
+        async function checkHealth() {
+            try {
+                const res = await fetch(`${API_BASE}/v1/health`);
+                const data = await res.json();
+                document.getElementById('apiStatus').innerHTML = `<span class="status-online">✅ ${data.status}</span>`;
+                document.getElementById('dbStatus').innerHTML = `<span class="status-online">✅ ${data.database}</span>`;
+            } catch (e) {
+                document.getElementById('apiStatus').innerHTML = '<span class="status-offline">❌ Offline</span>';
+                document.getElementById('dbStatus').innerHTML = '<span class="status-offline">❌ Unknown</span>';
+            }
+        }
+
+        async function checkTemporalStatus() {
+            try {
+                const res = await fetch(`${API_BASE}/v1/system/temporal-status`, {
+                    headers: { 'X-API-Key': API_KEY }
+                });
+                const data = await res.json();
+                const status = data.connected ? '✅ Connected' : '⚠️ Fallback Mode';
+                document.getElementById('temporalStatus').innerHTML = `<span class="${data.connected ? 'status-online' : ''}">${status}</span>`;
+            } catch (e) {
+                document.getElementById('temporalStatus').innerHTML = '<span class="status-offline">❌ Error</span>';
+            }
+        }
+
+        async function checkFactsCount() {
+            try {
+                const res = await fetch(`${API_BASE}/v1/health`);
+                const data = await res.json();
+                // For now, we'll show a static count since we don't have a dedicated endpoint
+                document.getElementById('factsCount').textContent = '6,287';
+            } catch (e) {
+                document.getElementById('factsCount').textContent = 'Unknown';
+            }
+        }
+
+        function setQuickClaim(claim) {
+            document.getElementById('claimInput').value = claim;
+        }
+
+        async function verifyClaim() {
+            const claim = document.getElementById('claimInput').value;
+            const domain = document.getElementById('domainSelect').value;
+            const loading = document.getElementById('certifyLoading');
+            const result = document.getElementById('certifyResult');
+
+            loading.classList.add('active');
+            result.innerHTML = '';
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/certify`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-API-Key': API_KEY
+                    },
+                    body: JSON.stringify({ claim, domain })
+                });
+
+                const data = await res.json();
+                loading.classList.remove('active');
+                result.innerHTML = renderCertifyResult(data);
+
+                // Store certificate ID if available
+                if (data.certificate_id) {
+                    document.getElementById('certIdInput').value = data.certificate_id;
+                }
+
+            } catch (e) {
+                loading.classList.remove('active');
+                result.innerHTML = `<div class="result-box" style="color: var(--danger);">Error: ${e.message}</div>`;
+            }
+        }
+
+        async function verifyAsync() {
+            const claim = document.getElementById('claimInput').value;
+            const domain = document.getElementById('domainSelect').value;
+            const loading = document.getElementById('certifyLoading');
+            const result = document.getElementById('certifyResult');
+
+            loading.classList.add('active');
+            result.innerHTML = '';
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/verify/async`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-API-Key': API_KEY
+                    },
+                    body: JSON.stringify({ claim, domain, timeout_hours: 24 })
+                });
+
+                const data = await res.json();
+                loading.classList.remove('active');
+                result.innerHTML = `
+                    <div class="result-box">
+                        <h3>Async Verification Result</h3>
+                        <p><strong>Workflow ID:</strong> ${data.workflow_id || 'N/A'}</p>
+                        <p><strong>Status:</strong> <span class="badge ${data.status === 'started' ? 'badge-success' : data.status === 'completed' ? 'badge-success' : 'badge-danger'}">${data.status || 'unknown'}</span></p>
+                        <p><strong>Message:</strong> ${data.message || 'No message'}</p>
+                        ${data.result ? `<pre>${JSON.stringify(data.result, null, 2)}</pre>` : ''}
+                    </div>
+                `;
+
+            } catch (e) {
+                loading.classList.remove('active');
+                result.innerHTML = `<div class="result-box" style="color: var(--danger);">Error: ${e.message}</div>`;
+            }
+        }
+
+        function renderCertifyResult(data) {
+            let verdictClass = 'badge-danger';
+            let verdictIcon = '❌';
+            let verdictText = 'UNKNOWN';
+
+            if (data.verdict === 'certified') {
+                verdictClass = 'badge-success';
+                verdictIcon = '✅';
+                verdictText = 'CERTIFIED';
+            } else if (data.verdict === 'pending_review') {
+                verdictClass = 'badge-warning';
+                verdictIcon = '⏳';
+                verdictText = 'PENDING REVIEW';
+            } else if (data.verdict === 'rejected') {
+                verdictClass = 'badge-danger';
+                verdictIcon = '❌';
+                verdictText = 'REJECTED';
+            } else {
+                verdictText = data.verdict ? data.verdict.toUpperCase() : 'UNKNOWN';
+            }
+
+            let html = `
+                <div style="margin-top: 20px;">
+                    <span class="badge ${verdictClass}" style="font-size: 1.2em;">${verdictIcon} ${verdictText}</span>
+                    
+                    <div class="metrics-grid">
+                        <div class="metric">
+                            <div class="metric-value">${(data.confidence * 100).toFixed(0)}%</div>
+                            <div class="metric-label">Confidence</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">${data.entity_grounding ? (data.entity_grounding * 100).toFixed(0) + '%' : 'N/A'}</div>
+                            <div class="metric-label">Entity Grounding</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">${data.relation_preservation ? (data.relation_preservation * 100).toFixed(0) + '%' : 'N/A'}</div>
+                            <div class="metric-label">Relation Preservation</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">${data.risk_level ? data.risk_level.toUpperCase() : 'N/A'}</div>
+                            <div class="metric-label">Risk Level</div>
+                        </div>
+                    </div>
+            `;
+
+            if (data.certificate_id) {
+                html += `<p><strong>Certificate ID:</strong> <code>${data.certificate_id}</code></p>`;
+            }
+
+            if (data.proof_hash) {
+                html += `<p><strong>Proof Hash:</strong> <code>${data.proof_hash.substring(0, 40)}...</code></p>`;
+            }
+
+            if (data.rejection_reasons && data.rejection_reasons.length > 0) {
+                html += `<p style="color: var(--warning);"><strong>Reasons:</strong> ${data.rejection_reasons.join(', ')}</p>`;
+            }
+
+            // Show confidence components if available
+            if (data.confidence_components) {
+                html += `<h4 style="margin-top: 20px;">🔬 Confidence Components Breakdown</h4>`;
+                html += `<div style="background: #1a202c; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 0.9em;">`;
+                for (const [key, value] of Object.entries(data.confidence_components)) {
+                    const percentage = (value * 100).toFixed(2);
+                    html += `<p><strong>${key.replace(/_/g, ' ')}:</strong> ${percentage}%</p>`;
+                }
+                html += `</div>`;
+            }
+
+            if (data.evidence && data.evidence.length > 0) {
+                html += `<h4 style="margin-top: 20px;">📚 Evidence (${data.evidence.length} sources)</h4>`;
+                data.evidence.slice(0, 3).forEach(e => {
+                    html += `
+                        <div class="evidence-item">
+                            <strong>${e.drug_name || 'FDA Source'}</strong> (${(e.similarity * 100).toFixed(0)}% match)
+                            <p style="margin-top: 5px; font-size: 0.9em; color: var(--text-muted);">${e.statement.substring(0, 200)}...</p>
+                        </div>
+                    `;
+                });
+            }
+
+            html += '</div>';
+            return html;
+        }
+
+        async function lookupCertificate() {
+            const certId = document.getElementById('certIdInput').value;
+            const result = document.getElementById('certLookupResult');
+
+            if (!certId) {
+                alert('Please enter a certificate ID');
+                return;
+            }
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/certificates/${certId}`, {
+                    headers: { 'X-API-Key': API_KEY }
+                });
+                const data = await res.json();
+                result.style.display = 'block';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.style.display = 'block';
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        async function verifyProof() {
+            const certId = document.getElementById('proofCertIdInput').value;
+            const result = document.getElementById('proofResult');
+
+            if (!certId) {
+                alert('Please enter a certificate ID');
+                return;
+            }
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/proofs/${certId}`, {
+                    headers: { 'X-API-Key': API_KEY }
+                });
+                const data = await res.json();
+                result.style.display = 'block';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.style.display = 'block';
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        async function certifyBatch() {
+            const claimsText = document.getElementById('batchClaimsInput').value;
+            const result = document.getElementById('batchResult');
+
+            if (!claimsText.trim()) {
+                alert('Please enter at least one claim');
+                return;
+            }
+
+            // Split by lines and filter out empty lines
+            const claims = claimsText.split('\n')
+                .map(claim => claim.trim())
+                .filter(claim => claim.length > 0);
+
+            if (claims.length === 0) {
+                alert('Please enter at least one valid claim');
+                return;
+            }
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/certify/batch`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-API-Key': API_KEY
+                    },
+                    body: JSON.stringify({ claims: claims.map(claim => ({ claim, domain: 'pharma' })) })
+                });
+                const data = await res.json();
+                result.style.display = 'block';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.style.display = 'block';
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        async function getAuditStats() {
+            const result = document.getElementById('auditResult');
+
+            try {
+                const res = await fetch(`${API_BASE}/v1/audit/stats`, {
+                    headers: { 'X-API-Key': API_KEY }
+                });
+                const data = await res.json();
+                result.style.display = 'block';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.style.display = 'block';
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        async function registerWebhook() {
+            const url = document.getElementById('webhookUrlInput').value;
+            const secret = document.getElementById('webhookSecretInput').value;
+            const eventsSelect = document.getElementById('webhookEventsSelect');
+            const selectedEvents = Array.from(eventsSelect.selectedOptions).map(option => option.value);
+            const result = document.getElementById('webhookResult');
+
+            if (!url) {
+                alert('Please enter a webhook URL');
+                return;
+            }
+
+            if (selectedEvents.length === 0) {
+                alert('Please select at least one event');
+                return;
+            }
+
+            try {
+                const webhookData = {
+                    url: url,
+                    events: selectedEvents
+                };
+
+                if (secret) {
+                    webhookData.secret = secret;
+                }
+
+                const res = await fetch(`${API_BASE}/v1/webhooks/register`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-API-Key': API_KEY
+                    },
+                    body: JSON.stringify(webhookData)
+                });
+                const data = await res.json();
+                result.style.display = 'block';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.style.display = 'block';
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('[id^="tab-"]').forEach(t => t.style.display = 'none');
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+            // Show selected tab
+            document.getElementById(`tab-${tabName}`).style.display = 'block';
+            event.target.classList.add('active');
+        }
+
+        // Initialize with some sample data
+        document.addEventListener('DOMContentLoaded', () => {
+            checkHealth();
+            checkTemporalStatus();
+            checkFactsCount();
+
+            // Set sample certificate ID
+            document.getElementById('certIdInput').value = 'TL-PHARMA-20260121-F2EA8A45';
+            document.getElementById('proofCertIdInput').value = 'TL-PHARMA-20260121-F2EA8A45';
+            document.getElementById('webhookUrlInput').value = 'https://httpbin.org/post';
+            document.getElementById('webhookSecretInput').value = 'demo-webhook-secret';
+
+            // Set sample batch claims
+            document.getElementById('batchClaimsInput').value = `Aspirin helps reduce pain
+Ibuprofen reduces fever
+Acetaminophen can temporarily relieve minor aches and pains
+Paracetamol is the same as acetaminophen`;
+        });
+
+        async function callEndpoint(endpoint, method) {
+            const result = document.getElementById('apiResult');
+            result.textContent = 'Loading...';
+
+            try {
+                const headers = { 'X-API-Key': API_KEY };
+                const res = await fetch(`${API_BASE}${endpoint}`, {
+                    method,
+                    headers: method === 'GET' ? headers : headers
+                });
+                const data = await res.json();
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+
+        async function callCustomEndpoint() {
+            const endpoint = document.getElementById('customEndpoint').value;
+            const method = document.getElementById('customMethod').value;
+            const body = document.getElementById('customBody').value;
+            const result = document.getElementById('apiResult');
+
+            result.textContent = 'Loading...';
+
+            try {
+                const headers = { 'X-API-Key': API_KEY };
+                const options = { method, headers };
+
+                if (method === 'POST' && body) {
+                    headers['Content-Type'] = 'application/json';
+                    options.body = body;
+                }
+
+                const res = await fetch(`${API_BASE}${endpoint}`, options);
+                const data = await res.json();
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+            }
+        }
+    </script>
+</body>
+
+</html>

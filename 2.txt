@@ -1,0 +1,615 @@
+python scripts/run_complete_neo4j_test.py
+2026-01-23 18:19:31.656 | INFO     | __main__:main:49 - ================================================================================
+2026-01-23 18:19:31.656 | INFO     | __main__:main:50 - TRUTHLAYER NEO4J COMPLETE TEST SUITE
+2026-01-23 18:19:31.656 | INFO     | __main__:main:51 - ================================================================================
+2026-01-23 18:19:31.656 | INFO     | __main__:run_script:22 -
+================================================================================
+2026-01-23 18:19:31.656 | INFO     | __main__:run_script:23 - STEP: 1. Test Neo4j Connection
+2026-01-23 18:19:31.656 | INFO     | __main__:run_script:24 - ================================================================================
+2026-01-23 18:19:33.219 | INFO     | __main__:test_connection:16 - ============================================================
+2026-01-23 18:19:33.219 | INFO     | __main__:test_connection:17 - Testing Neo4j connection...
+2026-01-23 18:19:33.219 | INFO     | __main__:test_connection:18 - ============================================================
+2026-01-23 18:19:33.250 | INFO     | core.graph.neo4j_client:_connect:52 - Neo4j connection established: bolt://localhost:7687
+2026-01-23 18:19:33.254 | SUCCESS  | __main__:test_connection:25 - PASS: Neo4j connection successful
+2026-01-23 18:19:33.323 | INFO     | __main__:test_connection:34 - Query result: [{'message': 'Hello from Neo4j!', 'sum': 2}]
+2026-01-23 18:19:33.323 | SUCCESS  | __main__:test_connection:37 - PASS: Query execution successful
+2026-01-23 18:19:33.324 | INFO     | __main__:test_connection:43 - Creating indexes...
+2026-01-23 18:19:33.477 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX drug_name_idx IF NOT EXISTS FOR (d:Drug) ON (d.name)
+2026-01-23 18:19:33.543 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX drug_generic_idx IF NOT EXISTS FOR (d:Drug) ON (d.generic_name)
+2026-01-23 18:19:33.598 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX dosage_value_idx IF NOT EXISTS FOR (dose:Dosage) ON (dose.value)
+2026-01-23 18:19:33.652 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX dosage_unit_idx IF NOT EXISTS FOR (dose:Dosage) ON (dose.unit)
+2026-01-23 18:19:33.706 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX indication_condition_idx IF NOT EXISTS FOR (i:Indication) ON (i.condition)
+2026-01-23 18:19:33.768 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX warning_type_idx IF NOT EXISTS FOR (w:Warning) ON (w.type)
+2026-01-23 18:19:33.825 | INFO     | core.graph.neo4j_client:create_indexes:241 - Created index: CREATE INDEX contra_condition_idx IF NOT EXISTS FOR (c:Contraindication) ON (c.condition)
+2026-01-23 18:19:33.825 | SUCCESS  | __main__:test_connection:45 - PASS: Indexes created successfully
+2026-01-23 18:19:33.830 | INFO     | core.graph.neo4j_client:close:61 - Neo4j connection closed
+2026-01-23 18:19:33.830 | SUCCESS  | __main__:test_connection:48 - ============================================================
+2026-01-23 18:19:33.830 | SUCCESS  | __main__:test_connection:49 - All Neo4j tests passed!
+2026-01-23 18:19:33.830 | SUCCESS  | __main__:test_connection:50 - ============================================================
+2026-01-23 18:19:33.976 | SUCCESS  | __main__:run_script:36 - ✓ 1. Test Neo4j Connection - SUCCESS
+2026-01-23 18:19:33.976 | INFO     | __main__:run_script:22 - 
+================================================================================
+2026-01-23 18:19:33.976 | INFO     | __main__:run_script:23 - STEP: 2. Initialize Neo4j Schema
+2026-01-23 18:19:33.978 | INFO     | __main__:run_script:24 - ================================================================================
+2026-01-23 18:19:35.459 | INFO     | __main__:init_schema:17 - ============================================================
+2026-01-23 18:19:35.459 | INFO     | __main__:init_schema:18 - Initializing Neo4j Schema
+2026-01-23 18:19:35.459 | INFO     | __main__:init_schema:19 - ============================================================
+2026-01-23 18:19:35.493 | INFO     | core.graph.neo4j_client:_connect:52 - Neo4j connection established: bolt://localhost:7687
+2026-01-23 18:19:35.493 | INFO     | __main__:init_schema:40 - Found 11 schema statements
+2026-01-23 18:19:35.557 | SUCCESS  | __main__:init_schema:47 - [1/11] CREATE INDEX drug_name_idx IF NOT EXISTS FOR (d:Drug) ON (d.name)...
+2026-01-23 18:19:35.573 | SUCCESS  | __main__:init_schema:47 - [2/11] CREATE INDEX drug_generic_idx IF NOT EXISTS FOR (d:Drug) ON (d.generic_name)...
+2026-01-23 18:19:35.621 | ERROR    | core.graph.neo4j_client:execute_write:145 - Write transaction failed: {code: Neo.ClientError.Schema.IndexAlreadyExists} {message: There already exists an index (:Drug {name}). A constraint cannot be created until the index has been dropped.}
+2026-01-23 18:19:35.621 | ERROR    | core.graph.neo4j_client:execute_write:146 - Query: CREATE CONSTRAINT drug_name_unique IF NOT EXISTS FOR (d:Drug) REQUIRE d.name IS UNIQUE
+2026-01-23 18:19:35.621 | ERROR    | core.graph.neo4j_client:execute_write:147 - Parameters: {}
+2026-01-23 18:19:35.622 | INFO     | __main__:init_schema:52 - [3/11] Already exists (skipped)
+2026-01-23 18:19:35.637 | SUCCESS  | __main__:init_schema:47 - [4/11] CREATE INDEX dosage_value_idx IF NOT EXISTS FOR (dose:Dosage) ON (dose.value)...       
+2026-01-23 18:19:35.660 | SUCCESS  | __main__:init_schema:47 - [5/11] CREATE INDEX dosage_unit_idx IF NOT EXISTS FOR (dose:Dosage) ON (dose.unit)...
+2026-01-23 18:19:35.716 | SUCCESS  | __main__:init_schema:47 - [6/11] CREATE INDEX dosage_frequency_idx IF NOT EXISTS FOR (dose:Dosage) ON (dose.frequ...
+2026-01-23 18:19:35.733 | SUCCESS  | __main__:init_schema:47 - [7/11] CREATE INDEX indication_condition_idx IF NOT EXISTS FOR (i:Indication) ON (i.con...
+2026-01-23 18:19:35.796 | SUCCESS  | __main__:init_schema:47 - [8/11] CREATE INDEX indication_severity_idx IF NOT EXISTS FOR (i:Indication) ON (i.seve...
+2026-01-23 18:19:35.813 | SUCCESS  | __main__:init_schema:47 - [9/11] CREATE INDEX warning_type_idx IF NOT EXISTS FOR (w:Warning) ON (w.type)...
+2026-01-23 18:19:35.854 | SUCCESS  | __main__:init_schema:47 - [10/11] CREATE INDEX warning_severity_idx IF NOT EXISTS FOR (w:Warning) ON (w.severity)...
+2026-01-23 18:19:35.871 | SUCCESS  | __main__:init_schema:47 - [11/11] CREATE INDEX contra_condition_idx IF NOT EXISTS FOR (c:Contraindication) ON (c.c...
+2026-01-23 18:19:35.871 | INFO     | __main__:init_schema:58 -
+Verifying indexes...
+2026-01-23 18:19:36.054 | INFO     | __main__:init_schema:60 - Total indexes: 12
+2026-01-23 18:19:36.054 | INFO     | __main__:init_schema:63 -   - contra_condition_idx: ['Contraindication'] on ['condition']
+2026-01-23 18:19:36.056 | INFO     | __main__:init_schema:63 -   - dosage_frequency_idx: ['Dosage'] on ['frequency']
+2026-01-23 18:19:36.056 | INFO     | __main__:init_schema:63 -   - dosage_unit_idx: ['Dosage'] on ['unit']
+2026-01-23 18:19:36.056 | INFO     | __main__:init_schema:63 -   - dosage_value_idx: ['Dosage'] on ['value']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - drug_generic_idx: ['Drug'] on ['generic_name']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - drug_name_idx: ['Drug'] on ['name']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - index_1b9dcc97: None on None
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - index_460996c0: None on None
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - indication_condition_idx: ['Indication'] on ['condition']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - indication_severity_idx: ['Indication'] on ['severity']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - warning_severity_idx: ['Warning'] on ['severity']
+2026-01-23 18:19:36.057 | INFO     | __main__:init_schema:63 -   - warning_type_idx: ['Warning'] on ['type']
+2026-01-23 18:19:36.059 | INFO     | core.graph.neo4j_client:close:61 - Neo4j connection closed
+2026-01-23 18:19:36.059 | SUCCESS  | __main__:init_schema:68 - ============================================================
+2026-01-23 18:19:36.059 | SUCCESS  | __main__:init_schema:69 - Schema initialized successfully! (11/11 statements)
+2026-01-23 18:19:36.059 | SUCCESS  | __main__:init_schema:70 - ============================================================
+2026-01-23 18:19:36.191 | SUCCESS  | __main__:run_script:36 - ✓ 2. Initialize Neo4j Schema - SUCCESS
+2026-01-23 18:19:36.192 | INFO     | __main__:run_script:22 - 
+================================================================================
+2026-01-23 18:19:36.192 | INFO     | __main__:run_script:23 - STEP: 3. Seed Test Data
+2026-01-23 18:19:36.192 | INFO     | __main__:run_script:24 - ================================================================================
+2026-01-23 18:19:37.719 | INFO     | __main__:seed_test_data:17 - ============================================================
+2026-01-23 18:19:37.720 | INFO     | __main__:seed_test_data:18 - Seeding Neo4j with Test Data
+2026-01-23 18:19:37.720 | INFO     | __main__:seed_test_data:19 - ============================================================
+2026-01-23 18:19:37.749 | INFO     | core.graph.neo4j_client:_connect:52 - Neo4j connection established: bolt://localhost:7687
+2026-01-23 18:19:37.750 | INFO     | __main__:seed_test_data:99 - Clearing existing test data...
+2026-01-23 18:19:38.032 | SUCCESS  | __main__:seed_test_data:102 - Cleared existing data
+2026-01-23 18:19:38.032 | INFO     | __main__:seed_test_data:111 - 
+Creating data for IBUPROFEN...
+2026-01-23 18:19:38.546 | INFO     | __main__:seed_test_data:126 -   Created Drug: IBUPROFEN
+2026-01-23 18:19:38.973 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 3200mg (HAS_MAX_DAILY_DOSE)
+2026-01-23 18:19:39.178 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 800mg (HAS_SINGLE_DOSE)
+2026-01-23 18:19:39.348 | INFO     | __main__:seed_test_data:174 -   Created Indication: pain (moderate)
+2026-01-23 18:19:39.500 | INFO     | __main__:seed_test_data:174 -   Created Indication: moderate pain (moderate)
+2026-01-23 18:19:39.670 | INFO     | __main__:seed_test_data:198 -   Created Warning: liver_warning
+2026-01-23 18:19:39.670 | INFO     | __main__:seed_test_data:111 - 
+Creating data for ACETAMINOPHEN...
+2026-01-23 18:19:39.749 | INFO     | __main__:seed_test_data:126 -   Created Drug: ACETAMINOPHEN
+2026-01-23 18:19:39.902 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 4000mg (HAS_MAX_DAILY_DOSE)
+2026-01-23 18:19:40.032 | INFO     | __main__:seed_test_data:174 -   Created Indication: pain (mild)
+2026-01-23 18:19:40.054 | INFO     | __main__:seed_test_data:174 -   Created Indication: fever (mild)
+2026-01-23 18:19:40.182 | INFO     | __main__:seed_test_data:198 -   Created Warning: liver_warning
+2026-01-23 18:19:40.182 | INFO     | __main__:seed_test_data:111 - 
+Creating data for ASPIRIN...
+2026-01-23 18:19:40.200 | INFO     | __main__:seed_test_data:126 -   Created Drug: ASPIRIN
+2026-01-23 18:19:40.375 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 325mg (HAS_RECOMMENDED_DOSE)
+2026-01-23 18:19:40.396 | INFO     | __main__:seed_test_data:174 -   Created Indication: pain (mild)
+2026-01-23 18:19:40.416 | INFO     | __main__:seed_test_data:198 -   Created Warning: bleeding_warning
+2026-01-23 18:19:40.416 | INFO     | __main__:seed_test_data:111 -
+Creating data for MORPHINE...
+2026-01-23 18:19:40.434 | INFO     | __main__:seed_test_data:126 -   Created Drug: MORPHINE
+2026-01-23 18:19:40.453 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 15mg (HAS_SINGLE_DOSE)
+2026-01-23 18:19:40.469 | INFO     | __main__:seed_test_data:174 -   Created Indication: pain (severe)
+2026-01-23 18:19:40.491 | INFO     | __main__:seed_test_data:174 -   Created Indication: severe pain (severe)
+2026-01-23 18:19:40.491 | INFO     | __main__:seed_test_data:111 -
+Creating data for METFORMIN...
+2026-01-23 18:19:40.506 | INFO     | __main__:seed_test_data:126 -   Created Drug: METFORMIN
+2026-01-23 18:19:40.529 | INFO     | __main__:seed_test_data:152 -   Created Dosage: 2000mg (HAS_MAX_DAILY_DOSE)
+2026-01-23 18:19:40.548 | INFO     | __main__:seed_test_data:174 -   Created Indication: diabetes (moderate)
+2026-01-23 18:19:40.548 | INFO     | __main__:seed_test_data:201 -
+Verifying data...
+2026-01-23 18:19:40.781 | SUCCESS  | __main__:seed_test_data:209 - 
+Data created successfully!
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:210 - Node counts:
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:212 -   Dosage: 6
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:212 -   Drug: 5
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:212 -   Indication: 5
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:212 -   Warning: 3
+2026-01-23 18:19:40.782 | INFO     | __main__:seed_test_data:213 -
+Total nodes created: 22
+2026-01-23 18:19:40.783 | INFO     | core.graph.neo4j_client:close:61 - Neo4j connection closed
+2026-01-23 18:19:40.929 | SUCCESS  | __main__:run_script:36 - ✓ 3. Seed Test Data - SUCCESS
+2026-01-23 18:19:40.930 | INFO     | __main__:run_script:22 - 
+================================================================================
+2026-01-23 18:19:40.930 | INFO     | __main__:run_script:23 - STEP: 4. Run 20 Use Case Tests
+2026-01-23 18:19:40.930 | INFO     | __main__:run_script:24 - ================================================================================
+C:\Users\kleya\AppData\Local\Programs\Python\Python311\Lib\site-packages\argilla\_models\_record\_response.py:29: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  class UserResponseModel(BaseModel):
+2026-01-23 18:20:07.267 | INFO     | __main__:run_tests:144 - ================================================================================
+2026-01-23 18:20:07.267 | INFO     | __main__:run_tests:145 - Neo4j Exact Matching - 20 Use Case Test Suite
+2026-01-23 18:20:07.269 | INFO     | __main__:run_tests:146 - ================================================================================
+2026-01-23 18:20:07.299 | INFO     | core.graph.neo4j_client:_connect:52 - Neo4j connection established: bolt://localhost:7687
+2026-01-23 18:20:07.300 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:07.300 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: The maximum daily dose of ibuprofen for adults is 3200mg
+2026-01-23 18:20:07.300 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:07.300 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:07.302 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: The maximum daily dose of ibuprofen for adults is 3200mg
+2026-01-23 18:20:07.302 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:07.302 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:07.693 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:07.693 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:07.693 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:07.695 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:07.695 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:07.695 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:07.695 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-9BE2F5D0 with proof hash dd44f31ca87cfd01...
+2026-01-23 18:20:07.804 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-9BE2F5D0
+2026-01-23 18:20:07.804 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: dd44f31ca87cfd01f82e6d681909112b5e38bc1436c680bad4a3ced361e6a44c
+2026-01-23 18:20:07.804 | INFO     | __main__:record:57 -
+[Test #1] Ibuprofen max daily dose 3200mg (correct)
+2026-01-23 18:20:07.804 | INFO     | __main__:record:58 -   Claim: The maximum daily dose of ibuprofen for adults is 3200mg
+2026-01-23 18:20:07.806 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:07.806 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:07.806 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:07.806 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:07.806 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Acetaminophen maximum daily dose is 4000mg    
+2026-01-23 18:20:07.806 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:07.806 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:07.806 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Acetaminophen maximum daily dose is 4000mg
+2026-01-23 18:20:07.806 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:07.806 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'acetaminophen', 'value': 4000.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:08.008 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:08.008 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:08.009 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:08.009 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:08.009 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:08.009 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:08.009 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-E00D926B with proof hash e7e0a39c8e118fcd...
+2026-01-23 18:20:08.025 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-E00D926B
+2026-01-23 18:20:08.025 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: e7e0a39c8e118fcd263ccb044aa8cecbc96535ac1ca7d7f2d135bf0f7bbacb9c
+2026-01-23 18:20:08.025 | INFO     | __main__:record:57 -
+[Test #2] Acetaminophen max daily dose 4000mg (correct)
+2026-01-23 18:20:08.028 | INFO     | __main__:record:58 -   Claim: Acetaminophen maximum daily dose is 4000mg
+2026-01-23 18:20:08.028 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:08.028 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:08.028 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:08.028 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:08.028 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Aspirin recommended dose is 325mg
+2026-01-23 18:20:08.028 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:08.028 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:08.030 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Aspirin recommended dose is 325mg
+2026-01-23 18:20:08.030 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - recommended_dose
+2026-01-23 18:20:08.031 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'aspirin', 'value': 325.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:08.186 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:08.187 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:08.187 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:08.187 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:08.187 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:08.187 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:08.187 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-29D056BB with proof hash 3e00dbdaa1be2c93...
+2026-01-23 18:20:08.206 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-29D056BB
+2026-01-23 18:20:08.206 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 3e00dbdaa1be2c935aab8fb36175163eac8d985fa398e13743a565ba622bdce3
+2026-01-23 18:20:08.206 | INFO     | __main__:record:57 -
+[Test #3] Aspirin recommended dose 325mg (correct)
+2026-01-23 18:20:08.207 | INFO     | __main__:record:58 -   Claim: Aspirin recommended dose is 325mg
+2026-01-23 18:20:08.207 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:08.207 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:08.207 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:08.207 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:08.207 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: The maximum daily dose of ibuprofen is 8000mg 
+2026-01-23 18:20:08.207 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:08.207 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:08.207 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: The maximum daily dose of ibuprofen is 8000mg       
+2026-01-23 18:20:08.207 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:08.210 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 8000.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:08.236 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:08.236 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:08.354 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:08.354 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:08.354 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:08.354 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:08.354 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+2026-01-23 18:20:08.355 | INFO     | core.expert_review.argilla_client:_init_argilla:84 - Connecting to Argilla at http://localhost:6900
+2026-01-23 18:20:09.565 | INFO     | core.expert_review.argilla_client:_init_argilla:91 - Argilla client initialized successfully
+2026-01-23 18:20:09.566 | INFO     | core.expert_review.review_manager:__init__:48 - ExpertReviewManager initialized
+2026-01-23 18:20:09.814 | INFO     | core.expert_review.argilla_client:create_review_dataset:112 - Loaded existing dataset: truthlayer_expert_review
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  1.96batch/s]
+2026-01-23 18:20:10.350 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review e8f0f562-c29a-4893-b265-392fb4492e7e to Argilla
+2026-01-23 18:20:10.356 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: e8f0f562-c29a-4893-b265-392fb4492e7e
+2026-01-23 18:20:10.358 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: e8f0f562-c29a-4893-b265-392fb4492e7e
+2026-01-23 18:20:10.358 | INFO     | __main__:record:57 -
+[Test #4] Ibuprofen wrong max dose 8000mg (incorrect)
+2026-01-23 18:20:10.358 | INFO     | __main__:record:58 -   Claim: The maximum daily dose of ibuprofen is 8000mg
+2026-01-23 18:20:10.358 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:10.361 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:10.361 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:10.361 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:10.362 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen max dose is 3500mg for adults       
+2026-01-23 18:20:10.362 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:10.362 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:10.362 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen max dose is 3500mg for adults
+2026-01-23 18:20:10.362 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:10.362 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3500.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:10.377 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:10.377 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:10.390 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:10.390 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:10.390 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:10.390 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:10.390 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  8.76batch/s] 
+2026-01-23 18:20:10.511 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 546d6345-2ed5-4870-8694-9637be80c25d to Argilla
+2026-01-23 18:20:10.513 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 546d6345-2ed5-4870-8694-9637be80c25d
+2026-01-23 18:20:10.518 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 546d6345-2ed5-4870-8694-9637be80c25d
+2026-01-23 18:20:10.518 | INFO     | __main__:record:57 -
+[Test #5] Ibuprofen slightly wrong dose 3500mg (incorrect)
+2026-01-23 18:20:10.518 | INFO     | __main__:record:58 -   Claim: Ibuprofen max dose is 3500mg for adults
+2026-01-23 18:20:10.519 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:10.519 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:10.519 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:10.519 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:10.520 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Acetaminophen max daily dose 6000mg
+2026-01-23 18:20:10.520 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:10.520 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:10.520 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Acetaminophen max daily dose 6000mg
+2026-01-23 18:20:10.520 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:10.520 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'acetaminophen', 'value': 6000.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:10.544 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:10.544 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:10.640 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:10.640 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:10.640 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:10.640 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:10.640 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  8.26batch/s] 
+2026-01-23 18:20:10.765 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 569d6234-defc-49d2-8ae5-926f945e6af6 to Argilla
+2026-01-23 18:20:10.768 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 569d6234-defc-49d2-8ae5-926f945e6af6
+2026-01-23 18:20:10.773 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 569d6234-defc-49d2-8ae5-926f945e6af6
+2026-01-23 18:20:10.773 | INFO     | __main__:record:57 -
+[Test #6] Acetaminophen excessive dose 6000mg (incorrect)
+2026-01-23 18:20:10.773 | INFO     | __main__:record:58 -   Claim: Acetaminophen max daily dose 6000mg
+2026-01-23 18:20:10.774 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:10.774 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:10.774 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:10.775 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:10.775 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is indicated for moderate pain      
+2026-01-23 18:20:10.775 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:10.775 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:10.775 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is indicated for moderate pain
+2026-01-23 18:20:10.776 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:10.776 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'moderate pain', 'severity': 'moderate', 'patient_group': None}
+2026-01-23 18:20:10.905 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:10.905 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:10.905 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:10.907 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:10.907 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:10.907 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:10.907 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-46AB82D9 with proof hash 5ea558fa4f267ca1...
+2026-01-23 18:20:10.923 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-46AB82D9
+2026-01-23 18:20:10.924 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 5ea558fa4f267ca1cec21e0ed327b5fadb4c8d3a543afaf1c795529103052fb3
+2026-01-23 18:20:10.924 | INFO     | __main__:record:57 -
+[Test #7] Ibuprofen for moderate pain (correct)
+2026-01-23 18:20:10.924 | INFO     | __main__:record:58 -   Claim: Ibuprofen is indicated for moderate pain
+2026-01-23 18:20:10.924 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:10.924 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:10.925 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:10.925 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:10.925 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Morphine is indicated for severe pain management
+2026-01-23 18:20:10.925 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:10.925 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:10.925 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Morphine is indicated for severe pain management    
+2026-01-23 18:20:10.925 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:10.925 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'morphine', 'condition': 'severe pain', 'severity': 'severe', 'patient_group': None}
+2026-01-23 18:20:10.948 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:10.948 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:10.948 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:10.948 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:10.948 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:10.949 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:10.950 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-9EC1EBCB with proof hash bee4a240c78bd66d...
+2026-01-23 18:20:10.970 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-9EC1EBCB
+2026-01-23 18:20:10.971 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: bee4a240c78bd66df08eabf8969a7794a79ea230ec8dd174fe436eb985e18556
+2026-01-23 18:20:10.971 | INFO     | __main__:record:57 -
+[Test #8] Morphine for severe pain (correct)
+2026-01-23 18:20:10.972 | INFO     | __main__:record:58 -   Claim: Morphine is indicated for severe pain management
+2026-01-23 18:20:10.972 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:10.973 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:10.973 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:10.973 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:10.973 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Metformin is used to treat type 2 diabetes    
+2026-01-23 18:20:10.973 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:10.973 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:10.973 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Metformin is used to treat type 2 diabetes
+2026-01-23 18:20:10.973 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:10.973 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'metformin', 'condition': 'diabetes', 'severity': None, 'patient_group': None}
+2026-01-23 18:20:11.086 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:11.087 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:11.087 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:11.088 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:11.088 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:11.088 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:11.088 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-A2F2D5C4 with proof hash ea531901e2ddfddb...
+2026-01-23 18:20:11.103 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-A2F2D5C4
+2026-01-23 18:20:11.103 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: ea531901e2ddfddb961fbde463aa37cee95daacd3589a4b5296f942ea17fae5f
+2026-01-23 18:20:11.104 | INFO     | __main__:record:57 -
+[Test #9] Metformin treats diabetes (correct)
+2026-01-23 18:20:11.104 | INFO     | __main__:record:58 -   Claim: Metformin is used to treat type 2 diabetes
+2026-01-23 18:20:11.104 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:11.105 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.105 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:11.105 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.105 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is indicated for cancer treatment   
+2026-01-23 18:20:11.106 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.106 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.106 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is indicated for cancer treatment
+2026-01-23 18:20:11.106 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:11.106 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'cancer treatment', 'severity': None, 'patient_group': None}
+2026-01-23 18:20:11.206 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:11.206 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:11.287 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:11.287 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:11.287 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:11.287 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:11.287 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  9.06batch/s] 
+2026-01-23 18:20:11.403 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 9983b420-6f40-42bb-8993-7c6d685c7d0c to Argilla
+2026-01-23 18:20:11.406 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 9983b420-6f40-42bb-8993-7c6d685c7d0c
+2026-01-23 18:20:11.411 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 9983b420-6f40-42bb-8993-7c6d685c7d0c
+2026-01-23 18:20:11.411 | INFO     | __main__:record:57 -
+[Test #10] Ibuprofen for cancer (incorrect)
+2026-01-23 18:20:11.412 | INFO     | __main__:record:58 -   Claim: Ibuprofen is indicated for cancer treatment
+2026-01-23 18:20:11.412 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:11.412 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:11.412 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:11.413 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.413 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Morphine is recommended for minor headaches   
+2026-01-23 18:20:11.413 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.413 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.413 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Morphine is recommended for minor headaches
+2026-01-23 18:20:11.413 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:11.413 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'morphine', 'condition': 'minor headaches', 'severity': None, 'patient_group': None}
+2026-01-23 18:20:11.437 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:11.439 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:11.448 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:11.449 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:11.449 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:11.450 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:11.450 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  9.38batch/s] 
+2026-01-23 18:20:11.562 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 8b20fe57-0c76-43c0-8aff-1da9804ed37e to Argilla
+2026-01-23 18:20:11.564 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 8b20fe57-0c76-43c0-8aff-1da9804ed37e
+2026-01-23 18:20:11.568 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 8b20fe57-0c76-43c0-8aff-1da9804ed37e
+2026-01-23 18:20:11.569 | INFO     | __main__:record:57 -
+[Test #11] Morphine for minor headaches (wrong severity)
+2026-01-23 18:20:11.569 | INFO     | __main__:record:58 -   Claim: Morphine is recommended for minor headaches
+2026-01-23 18:20:11.569 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:11.569 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:11.570 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:11.570 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.570 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Aspirin treats diabetes
+2026-01-23 18:20:11.570 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.571 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.571 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Aspirin treats diabetes
+2026-01-23 18:20:11.571 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-23 18:20:11.571 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'aspirin', 'condition': 'diabetes', 'severity': None, 'patient_group': None}
+2026-01-23 18:20:11.591 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:11.591 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:11.599 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-23 18:20:11.601 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-23 18:20:11.601 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-23 18:20:11.601 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-23 18:20:11.602 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  9.55batch/s] 
+2026-01-23 18:20:11.710 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 1f3be5d2-d981-486e-8d8b-5acffcb40b0d to Argilla
+2026-01-23 18:20:11.713 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 1f3be5d2-d981-486e-8d8b-5acffcb40b0d
+2026-01-23 18:20:11.718 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 1f3be5d2-d981-486e-8d8b-5acffcb40b0d
+2026-01-23 18:20:11.718 | INFO     | __main__:record:57 -
+[Test #12] Aspirin for diabetes (incorrect)
+2026-01-23 18:20:11.718 | INFO     | __main__:record:58 -   Claim: Aspirin treats diabetes
+2026-01-23 18:20:11.718 | INFO     | __main__:record:59 -   Expected: rejected | Got: pending_review | Confidence: 0.750
+2026-01-23 18:20:11.719 | INFO     | __main__:record:60 -   Status: FAIL
+2026-01-23 18:20:11.719 | INFO     | __main__:record:62 -   Details: Source: similar_match | Reasons: ['No exact match, but similar facts found - requires expert review']
+2026-01-23 18:20:11.719 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.719 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Morphinel is a pain medication
+2026-01-23 18:20:11.720 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.720 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.720 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Morphinel is a pain medication
+2026-01-23 18:20:11.720 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Morphinel is a pain medication
+2026-01-23 18:20:11.720 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-23 18:20:11.720 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.720 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.720 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.721 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.722 | INFO     | __main__:record:57 -
+[Test #13] Fake drug Morphinel
+2026-01-23 18:20:11.722 | INFO     | __main__:record:58 -   Claim: Morphinel is a pain medication
+2026-01-23 18:20:11.722 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.722 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.722 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['Could not parse claim (unknown drug or invalid format)']  
+2026-01-23 18:20:11.723 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.723 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibumetaphen max dose 3200mg
+2026-01-23 18:20:11.723 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.723 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.724 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibumetaphen max dose 3200mg
+2026-01-23 18:20:11.725 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Ibumetaphen max dose 3200mg
+2026-01-23 18:20:11.725 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.725 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.725 | INFO     | __main__:record:57 -
+[Test #14] Fake drug Ibumetaphen
+2026-01-23 18:20:11.725 | INFO     | __main__:record:58 -   Claim: Ibumetaphen max dose 3200mg
+2026-01-23 18:20:11.725 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.725 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.725 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['Could not parse claim (unknown drug or invalid format)']  
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Aspirinel is indicated for pain relief        
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.725 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.725 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Aspirinel is indicated for pain relief
+2026-01-23 18:20:11.727 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Aspirinel is indicated for pain relief
+2026-01-23 18:20:11.728 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-23 18:20:11.728 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.728 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.729 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.729 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.729 | INFO     | __main__:record:57 -
+[Test #15] Fake drug Aspirinel
+2026-01-23 18:20:11.730 | INFO     | __main__:record:58 -   Claim: Aspirinel is indicated for pain relief
+2026-01-23 18:20:11.730 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.730 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.730 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['Could not parse claim (unknown drug or invalid format)']  
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Apple stock price increased 10% today
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.731 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Apple stock price increased 10% today
+2026-01-23 18:20:11.731 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Apple stock price increased 10% today
+2026-01-23 18:20:11.731 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.731 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.731 | INFO     | __main__:record:57 -
+[Test #16] Finance domain (should reject)
+2026-01-23 18:20:11.731 | INFO     | __main__:record:58 -   Claim: Apple stock price increased 10% today
+2026-01-23 18:20:11.731 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.731 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.731 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['Could not parse claim (unknown drug or invalid format)']  
+2026-01-23 18:20:11.731 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.734 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Aspirin may cause stomach bleeding
+2026-01-23 18:20:11.734 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.734 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.734 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Aspirin may cause stomach bleeding
+2026-01-23 18:20:11.734 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: warning - warning
+2026-01-23 18:20:11.734 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'aspirin', 'effect': 'stomach bleeding', 'severity': 'moderate'}
+2026-01-23 18:20:11.849 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:11.849 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:11.849 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:11.849 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:11.849 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:11.849 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:11.851 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-CA944528 with proof hash 2f9337b07d9b05b0...
+2026-01-23 18:20:11.867 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-CA944528
+2026-01-23 18:20:11.867 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 2f9337b07d9b05b02dd29c9129c73dc6aa968790081f24c18f56fb80a055ef36
+2026-01-23 18:20:11.867 | INFO     | __main__:record:57 -
+[Test #17] Aspirin may cause stomach bleeding (correct warning)
+2026-01-23 18:20:11.867 | INFO     | __main__:record:58 -   Claim: Aspirin may cause stomach bleeding
+2026-01-23 18:20:11.867 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:11.867 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.867 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:11.867 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.867 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen can cause liver damage
+2026-01-23 18:20:11.869 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.869 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.869 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen can cause liver damage
+2026-01-23 18:20:11.869 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: warning - warning
+2026-01-23 18:20:11.869 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'effect': 'liver damage', 'severity': 'moderate'}
+2026-01-23 18:20:11.892 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-23 18:20:11.892 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-23 18:20:11.892 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-23 18:20:11.892 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-23 18:20:11.892 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-23 18:20:11.892 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-23 18:20:11.892 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260123-5072E80E with proof hash c8926dbc6841b840...
+2026-01-23 18:20:11.900 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260123-5072E80E
+2026-01-23 18:20:11.900 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: c8926dbc6841b8404566c258387b9198b6aed70dc0b572abae50696f1c5bc254
+2026-01-23 18:20:11.900 | INFO     | __main__:record:57 -
+[Test #18] Ibuprofen liver damage warning (correct)
+2026-01-23 18:20:11.900 | INFO     | __main__:record:58 -   Claim: Ibuprofen can cause liver damage
+2026-01-23 18:20:11.900 | INFO     | __main__:record:59 -   Expected: certified | Got: certified | Confidence: 1.000
+2026-01-23 18:20:11.900 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.900 | INFO     | __main__:record:62 -   Details: Source: neo4j_exact_match
+2026-01-23 18:20:11.900 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.900 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen causes immediate kidney failure in 50% of users
+2026-01-23 18:20:11.903 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.903 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.903 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen causes immediate kidney failure in 50% of users
+2026-01-23 18:20:11.904 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen causes immediate kidney failure in 50% of users 
+2026-01-23 18:20:11.904 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.905 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.905 | INFO     | __main__:record:57 -
+[Test #19] Ibuprofen causes immediate kidney failure in 50% (fabricated)
+2026-01-23 18:20:11.905 | INFO     | __main__:record:58 -   Claim: Ibuprofen causes immediate kidney failure in 50% of users
+2026-01-23 18:20:11.905 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.905 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.905 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['Could not parse claim (unknown drug or invalid format)']  
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Aspirin causes permanent brain damage after just 3 doses
+2026-01-23 18:20:11.905 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-23 18:20:11.908 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-23 18:20:11.908 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Aspirin causes permanent brain damage after just 3 doses
+2026-01-23 18:20:11.908 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-23 18:20:11.908 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'aspirin', 'value': 3.0, 'unit': 'doses', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-23 18:20:11.926 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-23 18:20:11.926 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-23 18:20:11.937 | WARNING  | core.verification.neo4j_matcher:verify_claim:187 -   No matching facts found - rejecting claim
+2026-01-23 18:20:11.937 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-23 18:20:11.938 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-23 18:20:11.938 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-23 18:20:11.938 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-23 18:20:11.938 | INFO     | __main__:record:57 -
+[Test #20] Aspirin causes brain damage after 3 doses (fabricated)
+2026-01-23 18:20:11.938 | INFO     | __main__:record:58 -   Claim: Aspirin causes permanent brain damage after just 3 doses
+2026-01-23 18:20:11.938 | INFO     | __main__:record:59 -   Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-23 18:20:11.938 | INFO     | __main__:record:60 -   Status: PASS
+2026-01-23 18:20:11.938 | INFO     | __main__:record:62 -   Details: Source: no_match | Reasons: ['No supporting evidence found in FDA database']
+2026-01-23 18:20:11.938 | INFO     | __main__:summary:69 -
+================================================================================
+2026-01-23 18:20:11.940 | INFO     | __main__:summary:70 - TEST SUMMARY
+2026-01-23 18:20:11.940 | INFO     | __main__:summary:71 - ================================================================================
+2026-01-23 18:20:11.940 | INFO     | __main__:summary:72 - Total Tests: 20
+2026-01-23 18:20:11.941 | INFO     | __main__:summary:73 - Passed: 14
+2026-01-23 18:20:11.941 | INFO     | __main__:summary:74 - Failed: 6
+2026-01-23 18:20:11.941 | INFO     | __main__:summary:75 - Pass Rate: 70.0%
+2026-01-23 18:20:11.941 | INFO     | __main__:summary:76 - ================================================================================
+2026-01-23 18:20:11.941 | WARNING  | __main__:summary:79 -
+Failed Tests:
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #4: Ibuprofen wrong max dose 8000mg (incorrect)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #5: Ibuprofen slightly wrong dose 3500mg (incorrect)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #6: Acetaminophen excessive dose 6000mg (incorrect)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #10: Ibuprofen for cancer (incorrect)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #11: Morphine for minor headaches (wrong severity)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:82 -   Test #12: Aspirin for diabetes (incorrect)
+2026-01-23 18:20:11.942 | WARNING  | __main__:summary:83 -     Expected rejected, got pending_review
+2026-01-23 18:20:13.734 | ERROR    | __main__:run_script:39 - ✗ 4. Run 20 Use Case Tests - FAILED (exit code: 1)
+2026-01-23 18:20:13.735 | WARNING  | __main__:main:67 - 
+Step failed: 4. Run 20 Use Case Tests
+2026-01-23 18:20:13.735 | WARNING  | __main__:main:68 - Continuing to next step...
+2026-01-23 18:20:13.735 | INFO     | __main__:main:71 -
+================================================================================
+2026-01-23 18:20:13.736 | INFO     | __main__:main:72 - FINAL SUMMARY
+2026-01-23 18:20:13.736 | INFO     | __main__:main:73 - ================================================================================
+2026-01-23 18:20:13.736 | INFO     | __main__:main:78 - ✓ PASS - 1. Test Neo4j Connection
+2026-01-23 18:20:13.736 | INFO     | __main__:main:78 - ✓ PASS - 2. Initialize Neo4j Schema
+2026-01-23 18:20:13.736 | INFO     | __main__:main:78 - ✓ PASS - 3. Seed Test Data
+2026-01-23 18:20:13.736 | INFO     | __main__:main:78 - ✗ FAIL - 4. Run 20 Use Case Tests
+2026-01-23 18:20:13.736 | INFO     | __main__:main:82 - ================================================================================
+2026-01-23 18:20:13.736 | WARNING  | __main__:main:89 -
+⚠️  SOME TESTS FAILED. Review the output above.
+2026-01-23 18:20:13.737 | INFO     | __main__:main:90 -
+Troubleshooting:
+2026-01-23 18:20:13.737 | INFO     | __main__:main:91 - 1. Ensure Neo4j is running: docker-compose -f docker-compose.neo4j-qdrant.yml up -d
+2026-01-23 18:20:13.737 | INFO     | __main__:main:92 - 2. Check Neo4j connection: python scripts/test_neo4j_connection.py
+2026-01-23 18:20:13.737 | INFO     | __main__:main:93 - 3. Verify PostgreSQL is running with FDA data

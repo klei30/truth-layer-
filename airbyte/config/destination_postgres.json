@@ -1,0 +1,22 @@
+{
+  "destinationDefinitionId": "25c5221d-dce2-4163-ade9-739ef790f503",
+  "destinationName": "PostgreSQL Facts Database",
+  "workspaceId": "truthlayer",
+  "configuration": {
+    "host": "postgres",
+    "port": 5432,
+    "database": "truthlayer",
+    "schema": "public",
+    "username": "truthlayer",
+    "password": "truthlayer_dev_2024",
+    "ssl": false,
+    "tunnel_method": {
+      "tunnel_method": "NO_TUNNEL"
+    },
+    "ssl_modes": {
+      "mode": "disable"
+    },
+    "jdbc_url_params": "stringType=unspecified",
+    "destination_type": "postgresql"
+  }
+}

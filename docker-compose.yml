@@ -1,0 +1,125 @@
+services:
+  # PostgreSQL with pgvector extension
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: truthlayer_postgres
+    environment:
+      POSTGRES_DB: truthlayer
+      POSTGRES_USER: truthlayer
+      POSTGRES_PASSWORD: truthlayer_dev_2024
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U truthlayer"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis for caching and rate limiting
+  redis:
+    image: redis:7-alpine
+    container_name: truthlayer_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Optional: Adminer for database management
+  adminer:
+    image: adminer:latest
+    container_name: truthlayer_adminer
+    environment:
+      ADMINER_DEFAULT_SERVER: postgres
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+  # Elasticsearch for Temporal visibility and Argilla
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.11.1
+    container_name: truthlayer_elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+    ports:
+      - "9200:9200"
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s http://localhost:9200/_cluster/health | grep -vq '\"status\":\"red\"'"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  # Temporal Server for async workflows
+  temporal:
+    image: temporalio/auto-setup:1.22
+    container_name: truthlayer_temporal
+    environment:
+      - DB=postgresql
+      - DB_PORT=5432
+      - POSTGRES_USER=truthlayer
+      - POSTGRES_PWD=truthlayer_dev_2024
+      - POSTGRES_SEEDS=postgres
+      - DYNAMIC_CONFIG_FILE_PATH=config/dynamicconfig/development.yaml
+      - ENABLE_ES=true
+      - ES_SEEDS=elasticsearch
+      - ES_VERSION=v8
+    ports:
+      - "7233:7233"
+    volumes:
+      - ./temporal-config:/etc/temporal/config/dynamicconfig
+    depends_on:
+      postgres:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+
+  # Temporal Web UI
+  temporal-ui:
+    image: temporalio/ui:2.21.3
+    container_name: truthlayer_temporal_ui
+    environment:
+      - TEMPORAL_ADDRESS=temporal:7233
+      - TEMPORAL_CORS_ORIGINS=http://localhost:3000
+    ports:
+      - "8088:8080"
+    depends_on:
+      - temporal
+
+  # Argilla for expert annotation UI (v2.x)
+  argilla:
+    image: argilla/argilla-server:latest
+    container_name: truthlayer_argilla
+    environment:
+      - ARGILLA_ELASTICSEARCH=http://elasticsearch:9200
+      - ARGILLA_REDIS_URL=redis://redis:6379/0
+      - ARGILLA_HOME_PATH=/var/lib/argilla
+      - ARGILLA_AUTH_SECRET_KEY=truthlayer_argilla_secret_key_2024
+      - ARGILLA_ENABLE_TELEMETRY=false
+      - USERNAME=owner
+      - PASSWORD=12345678
+      - API_KEY=owner.apikey
+    ports:
+      - "6900:6900"
+    volumes:
+      - argilla_data:/var/lib/argilla
+    depends_on:
+      - postgres
+      - redis
+      - elasticsearch
+
+volumes:
+  postgres_data:
+  redis_data:
+  elasticsearch_data:
+  argilla_data:

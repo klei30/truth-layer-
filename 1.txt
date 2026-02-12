@@ -1,0 +1,870 @@
+  | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: New video game released
+2026-01-24 16:16:26.481 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.482 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.482 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: New video game released
+2026-01-24 16:16:26.482 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: New video game released
+2026-01-24 16:16:26.483 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.483 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.483 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.483 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.483 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.483 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.483 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Bitcoin price reaches new high
+2026-01-24 16:16:26.484 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.484 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.484 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Bitcoin price reaches new high
+2026-01-24 16:16:26.484 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Bitcoin price reaches new high
+2026-01-24 16:16:26.484 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.484 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.484 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.485 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.485 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.485 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.485 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Corn harvest exceeds expectations
+2026-01-24 16:16:26.485 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.486 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.486 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Corn harvest exceeds expectations
+2026-01-24 16:16:26.486 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Corn harvest exceeds expectations
+2026-01-24 16:16:26.486 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.487 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.487 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.487 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.487 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.488 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.488 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Oil prices drop 20%
+2026-01-24 16:16:26.488 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.488 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.488 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Oil prices drop 20%
+2026-01-24 16:16:26.488 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Oil prices drop 20%
+2026-01-24 16:16:26.488 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.489 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.489 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.489 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.489 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.490 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.490 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: New defense budget approved
+2026-01-24 16:16:26.490 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.491 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.491 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: New defense budget approved
+2026-01-24 16:16:26.491 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: New defense budget approved
+2026-01-24 16:16:26.491 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.491 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.492 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.492 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.492 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.493 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.493 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: NASA launches new mission
+2026-01-24 16:16:26.493 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.493 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.493 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: NASA launches new mission
+2026-01-24 16:16:26.493 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: NASA launches new mission
+2026-01-24 16:16:26.494 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.494 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.494 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.494 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.495 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.495 | INFO     | __main__:run_tests:742 -
+====================================================================================================
+2026-01-24 16:16:26.495 | INFO     | __main__:run_tests:743 - CATEGORY 13: BOUNDARY CONDITIONS (20 tests)
+2026-01-24 16:16:26.495 | INFO     | __main__:run_tests:744 - ====================================================================================================
+2026-01-24 16:16:26.496 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.496 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: 
+2026-01-24 16:16:26.496 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.496 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.497 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: 
+2026-01-24 16:16:26.497 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: 
+2026-01-24 16:16:26.497 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.498 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.498 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.499 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.499 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.499 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.500 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen
+2026-01-24 16:16:26.500 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.500 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.500 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen
+2026-01-24 16:16:26.501 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen
+2026-01-24 16:16:26.501 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.502 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.503 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.503 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.504 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.505 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.505 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Pain
+2026-01-24 16:16:26.505 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.506 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.507 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Pain
+2026-01-24 16:16:26.508 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Pain
+2026-01-24 16:16:26.508 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.508 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.510 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.511 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.511 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.512 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.512 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: 3200
+2026-01-24 16:16:26.512 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.513 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.514 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: 3200
+2026-01-24 16:16:26.514 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: 3200
+2026-01-24 16:16:26.514 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.514 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.517 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.518 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.518 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.518 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.518 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: mg
+2026-01-24 16:16:26.518 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.520 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.520 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: mg
+2026-01-24 16:16:26.520 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: mg
+2026-01-24 16:16:26.520 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.520 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.522 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.522 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.522 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.523 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.523 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen @#$% 3200mg
+2026-01-24 16:16:26.523 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.524 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.524 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen @#$% 3200mg
+2026-01-24 16:16:26.525 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.526 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.546 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.546 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.547 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.548 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.548 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.548 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.548 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-95FC0ED1 with proof hash 6829f5cb77c45a26...
+2026-01-24 16:16:26.567 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-95FC0ED1
+2026-01-24 16:16:26.567 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 6829f5cb77c45a2623f75fa2b899692ddfce9ecbff8886094c46046fbf6e5c34
+2026-01-24 16:16:26.567 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.567 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 💊 3200mg
+2026-01-24 16:16:26.568 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.568 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.568 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 💊 3200mg
+2026-01-24 16:16:26.569 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.569 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.589 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.590 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.590 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.591 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.591 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.591 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.591 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-E35500FC with proof hash b95bb958cd68fa77...
+2026-01-24 16:16:26.600 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-E35500FC
+2026-01-24 16:16:26.600 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: b95bb958cd68fa7777814cc2fd7b2b539143dd3ef5e15760d67c48209b787ff4
+2026-01-24 16:16:26.601 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.601 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief 
+2026-01-24 16:16:26.602 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.602 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.602 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief is used for pain relief 
+2026-01-24 16:16:26.603 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-24 16:16:26.603 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'pain relief', 'severity': None, 'patient_group': None}
+2026-01-24 16:16:26.618 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:26.618 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:26.625 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-24 16:16:26.626 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-24 16:16:26.626 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-24 16:16:26.626 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-24 16:16:26.627 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 15.95batch/s] 
+2026-01-24 16:16:26.696 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review ae8c878f-13d4-4ec1-a6b7-a5634b00ce80 to Argilla
+2026-01-24 16:16:26.698 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: ae8c878f-13d4-4ec1-a6b7-a5634b00ce80
+2026-01-24 16:16:26.702 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: ae8c878f-13d4-4ec1-a6b7-a5634b00ce80
+2026-01-24 16:16:26.702 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.703 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen Ibuprofen Ibuprofen 3200mg
+2026-01-24 16:16:26.703 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.703 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.703 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen Ibuprofen Ibuprofen 3200mg
+2026-01-24 16:16:26.704 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.704 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.714 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.714 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.714 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.714 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.714 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.714 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.714 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-0ED09224 with proof hash 294585784bfdda87...
+2026-01-24 16:16:26.722 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-0ED09224
+2026-01-24 16:16:26.722 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 294585784bfdda8724aa2abde61f42e8f5cf2be91f2abc3f1d9a19b8ba10f8ec
+2026-01-24 16:16:26.723 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.723 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: iBuPrOfEn 3200MG
+2026-01-24 16:16:26.723 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.723 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.723 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: iBuPrOfEn 3200MG
+2026-01-24 16:16:26.723 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.723 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.732 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.734 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.734 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.734 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.734 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.734 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.734 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-61A716E6 with proof hash 0829d2cf113d151b...
+2026-01-24 16:16:26.741 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-61A716E6
+2026-01-24 16:16:26.741 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 0829d2cf113d151b731a36634412ffd36c0b1468f545babbf383a2e2b6f813e1
+2026-01-24 16:16:26.743 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.743 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen     3200mg
+2026-01-24 16:16:26.743 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.743 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.743 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen     3200mg
+2026-01-24 16:16:26.743 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.743 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.754 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.754 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.754 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.754 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.754 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.755 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.755 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-06687884 with proof hash af169f3fe9f3648a...
+2026-01-24 16:16:26.762 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-06687884
+2026-01-24 16:16:26.762 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: af169f3fe9f3648a351e8c3e24ca5fa6f472863f421b8b4244005bfff60f7bc2
+2026-01-24 16:16:26.763 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.763 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen
+3200mg
+2026-01-24 16:16:26.763 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.763 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.763 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen
+3200mg
+2026-01-24 16:16:26.764 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.764 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.773 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.773 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.773 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.774 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.774 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.774 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.775 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-1F6B21DD with proof hash 37e618f4817411e1...
+2026-01-24 16:16:26.781 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-1F6B21DD
+2026-01-24 16:16:26.781 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 37e618f4817411e1e6b3a32dd9c2e99578d485bf00588810b0ed41c1f2891b7b
+2026-01-24 16:16:26.781 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.781 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen        3200mg
+2026-01-24 16:16:26.781 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.781 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.781 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen      3200mg
+2026-01-24 16:16:26.781 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.781 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.792 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.793 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.793 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.793 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.793 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.793 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.793 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-A2CB4F98 with proof hash 066b52879e236645...
+2026-01-24 16:16:26.799 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-A2CB4F98
+2026-01-24 16:16:26.802 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 066b52879e23664592ab9ff6e1f29efff1f5b29ed21c7b49446326364df14a53
+2026-01-24 16:16:26.802 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.802 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: IBUPROFEN MAXIMUM DOSE 3200MG DAILY
+2026-01-24 16:16:26.802 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.802 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.803 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: IBUPROFEN MAXIMUM DOSE 3200MG DAILY
+2026-01-24 16:16:26.803 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.803 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.815 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.816 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.816 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.816 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.816 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.816 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.817 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-61BBBF00 with proof hash 66fc7fd37a4e3e5c...
+2026-01-24 16:16:26.824 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-61BBBF00
+2026-01-24 16:16:26.824 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 66fc7fd37a4e3e5c5cffbd8e09c9f859534ec076e83b8c2fa873da2d0bfc312d
+2026-01-24 16:16:26.824 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.825 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen3200mgmaximumdaily
+2026-01-24 16:16:26.825 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.825 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.825 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen3200mgmaximumdaily
+2026-01-24 16:16:26.826 | WARNING  | core.parsing.claim_parser:parse:107 - Could not extract drug name from: Ibuprofen3200mgmaximumdaily
+2026-01-24 16:16:26.826 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.826 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.826 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.826 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.826 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.827 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.827 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen! Max dose? 3200mg.
+2026-01-24 16:16:26.827 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.827 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.827 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen! Max dose? 3200mg.
+2026-01-24 16:16:26.827 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.828 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.837 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:26.837 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:26.837 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:26.837 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:26.837 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:26.837 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:26.838 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-6A00F07F with proof hash e6d7022ccb782392...
+2026-01-24 16:16:26.843 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-6A00F07F
+2026-01-24 16:16:26.846 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: e6d7022ccb7823922d193f6e94eb729e6e7c2a69829db315fa099e3bdd144f08
+2026-01-24 16:16:26.846 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.846 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen three thousand two hundred mg       
+2026-01-24 16:16:26.846 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.847 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.847 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen three thousand two hundred mg
+2026-01-24 16:16:26.847 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.847 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.847 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.847 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.848 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.848 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.848 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen MMMCC mg
+2026-01-24 16:16:26.848 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.848 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.848 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen MMMCC mg
+2026-01-24 16:16:26.848 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:26.849 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.849 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.849 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.850 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.850 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.850 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 3.2e3 mg
+2026-01-24 16:16:26.850 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.850 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.850 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 3.2e3 mg
+2026-01-24 16:16:26.850 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.850 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3.2, 'unit': 'e', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:26.913 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:26.914 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:26.987 | WARNING  | core.verification.neo4j_matcher:verify_claim:187 -   No matching facts found - rejecting claim
+2026-01-24 16:16:26.988 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:26.988 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:26.988 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:26.988 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:26.988 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:26.990 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 3200½ mg
+2026-01-24 16:16:26.990 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:26.990 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:26.990 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 3200½ mg
+2026-01-24 16:16:26.990 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:26.991 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:27.003 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:27.003 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:27.004 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:27.004 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:27.004 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:27.005 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:27.005 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-2C514D9B with proof hash 0ef106e39069ebec...
+2026-01-24 16:16:27.016 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-2C514D9B
+2026-01-24 16:16:27.017 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 0ef106e39069ebec0912749c1d3e80a52c488ca7fddc9af66f324d6c63af1124
+2026-01-24 16:16:27.017 | INFO     | __main__:run_tests:779 -
+====================================================================================================
+2026-01-24 16:16:27.017 | INFO     | __main__:run_tests:780 - CATEGORY 14: MIXED CLAIMS (20 tests)
+2026-01-24 16:16:27.017 | INFO     | __main__:run_tests:781 - ====================================================================================================
+2026-01-24 16:16:27.017 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.017 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 3200mg treats cancer
+2026-01-24 16:16:27.017 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.017 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.019 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 3200mg treats cancer
+2026-01-24 16:16:27.019 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:27.019 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:27.032 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:27.032 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:27.032 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:27.034 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:27.034 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:27.034 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:27.034 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-0FBDAF34 with proof hash b99fcee73b233188...
+2026-01-24 16:16:27.043 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-0FBDAF34
+2026-01-24 16:16:27.044 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: b99fcee73b23318876273aa9323c4a6fcc3ffa6b1cf62efe85b72517a49c0968
+2026-01-24 16:16:27.044 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.044 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 400mg for pain and fever
+2026-01-24 16:16:27.044 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.044 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.044 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 400mg for pain and fever
+2026-01-24 16:16:27.044 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:27.044 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 400.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:27.058 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:27.058 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:27.063 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-24 16:16:27.063 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-24 16:16:27.064 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-24 16:16:27.064 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-24 16:16:27.064 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 12.89batch/s] 
+2026-01-24 16:16:27.146 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 293fe076-7722-444e-96ea-6188e5cc75bb to Argilla
+2026-01-24 16:16:27.149 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 293fe076-7722-444e-96ea-6188e5cc75bb
+2026-01-24 16:16:27.154 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 293fe076-7722-444e-96ea-6188e5cc75bb
+2026-01-24 16:16:27.154 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.155 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen 3200mg causes instant death
+2026-01-24 16:16:27.155 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.155 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.155 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen 3200mg causes instant death
+2026-01-24 16:16:27.155 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: dosage - max_daily_dose
+2026-01-24 16:16:27.155 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'value': 3200.0, 'unit': 'mg', 'frequency': 'daily', 'patient_type': 'adult'}
+2026-01-24 16:16:27.167 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:230 -   Found 1 exact matches
+2026-01-24 16:16:27.167 | SUCCESS  | core.verification.neo4j_matcher:verify_claim:161 -   EXACT MATCH FOUND - Certifying claim
+2026-01-24 16:16:27.167 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: certified
+2026-01-24 16:16:27.167 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 1.0
+2026-01-24 16:16:27.167 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: neo4j_exact_match
+2026-01-24 16:16:27.167 | SUCCESS  | core.certification.neo4j_engine:certify:100 - CERTIFIED: Exact match found in Neo4j knowledge graph
+2026-01-24 16:16:27.169 | INFO     | core.certification.proof_generator:create_certificate_data:147 - Generated certificate TL-PHARMA-20260124-0FC528A0 with proof hash 947fecd2188632d4...
+2026-01-24 16:16:27.178 | SUCCESS  | core.certification.neo4j_engine:certify:143 - Certificate ID: TL-PHARMA-20260124-0FC528A0
+2026-01-24 16:16:27.178 | SUCCESS  | core.certification.neo4j_engine:certify:144 - Proof Hash: 947fecd2188632d4f387799585dba8255f24df0d1ef40d00180d93b060131c09
+2026-01-24 16:16:27.179 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.179 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen high dose for severe pain
+2026-01-24 16:16:27.179 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.179 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.179 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen high dose for severe pain
+2026-01-24 16:16:27.179 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.180 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.180 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.180 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.181 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.181 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.181 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen for various conditions
+2026-01-24 16:16:27.181 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.181 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.182 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen for various conditions
+2026-01-24 16:16:27.182 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-24 16:16:27.182 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'various conditions', 'severity': None, 'patient_group': None}
+2026-01-24 16:16:27.194 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:27.194 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:27.201 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-24 16:16:27.201 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-24 16:16:27.202 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-24 16:16:27.202 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-24 16:16:27.202 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  9.54batch/s] 
+2026-01-24 16:16:27.312 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 0b2292f4-0d6c-4e8b-b02a-06c194f273d6 to Argilla
+2026-01-24 16:16:27.314 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 0b2292f4-0d6c-4e8b-b02a-06c194f273d6
+2026-01-24 16:16:27.318 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 0b2292f4-0d6c-4e8b-b02a-06c194f273d6
+2026-01-24 16:16:27.319 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.319 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is a common medication
+2026-01-24 16:16:27.319 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.319 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.319 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is a common medication
+2026-01-24 16:16:27.320 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is a common medication
+2026-01-24 16:16:27.320 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.320 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.321 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.321 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.321 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.321 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.322 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen was developed in the 1960s
+2026-01-24 16:16:27.322 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.322 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.322 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen was developed in the 1960s
+2026-01-24 16:16:27.323 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen was developed in the 1960s
+2026-01-24 16:16:27.323 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.323 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.323 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.323 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.323 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.323 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.324 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is safer than Morphine for mild pain
+2026-01-24 16:16:27.324 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.325 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.325 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is safer than Morphine for mild pain      
+2026-01-24 16:16:27.325 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-24 16:16:27.325 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'mild pain', 'severity': 'mild', 'patient_group': None}
+2026-01-24 16:16:27.334 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:27.336 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:27.341 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-24 16:16:27.341 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-24 16:16:27.341 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-24 16:16:27.341 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-24 16:16:27.341 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 15.69batch/s] 
+2026-01-24 16:16:27.410 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review a7c64fb7-7eab-423d-8102-9edf5f831f0c to Argilla
+2026-01-24 16:16:27.412 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: a7c64fb7-7eab-423d-8102-9edf5f831f0c
+2026-01-24 16:16:27.415 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: a7c64fb7-7eab-423d-8102-9edf5f831f0c
+2026-01-24 16:16:27.416 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.416 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is stronger than Morphine
+2026-01-24 16:16:27.416 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.417 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.417 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is stronger than Morphine
+2026-01-24 16:16:27.417 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is stronger than Morphine
+2026-01-24 16:16:27.417 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.417 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.417 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.418 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.418 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.418 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.418 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen works by inhibiting COX enzymes     
+2026-01-24 16:16:27.418 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.418 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.419 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen works by inhibiting COX enzymes
+2026-01-24 16:16:27.419 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen works by inhibiting COX enzymes
+2026-01-24 16:16:27.419 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.419 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.419 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.419 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.419 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.419 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.419 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen has a half-life of 2-4 hours        
+2026-01-24 16:16:27.420 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.420 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.420 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen has a half-life of 2-4 hours
+2026-01-24 16:16:27.420 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen has a half-life of 2-4 hours
+2026-01-24 16:16:27.420 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.420 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.420 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.420 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.420 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.422 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.422 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is metabolized in the liver
+2026-01-24 16:16:27.422 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.422 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.422 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is metabolized in the liver
+2026-01-24 16:16:27.423 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is metabolized in the liver
+2026-01-24 16:16:27.423 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.423 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.423 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.423 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.423 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.424 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.424 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is excreted by the kidneys
+2026-01-24 16:16:27.424 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.425 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.425 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is excreted by the kidneys
+2026-01-24 16:16:27.425 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is excreted by the kidneys
+2026-01-24 16:16:27.425 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.425 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.425 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.426 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.426 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.426 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.426 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Advil and Ibuprofen are the same medication   
+2026-01-24 16:16:27.426 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.427 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.427 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Advil and Ibuprofen are the same medication
+2026-01-24 16:16:27.427 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Advil and Ibuprofen are the same medication
+2026-01-24 16:16:27.427 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.427 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.427 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.427 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.428 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.428 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is available over the counter       
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.429 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is available over the counter
+2026-01-24 16:16:27.429 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is available over the counter
+2026-01-24 16:16:27.429 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.429 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Morphine requires a prescription
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.429 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.429 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Morphine requires a prescription
+2026-01-24 16:16:27.431 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Morphine requires a prescription
+2026-01-24 16:16:27.431 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.431 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Morphine is a Schedule II controlled substance
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.431 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Morphine is a Schedule II controlled substance      
+2026-01-24 16:16:27.431 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Morphine is a Schedule II controlled substance
+2026-01-24 16:16:27.431 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.431 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.433 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen formula is C13H18O2
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.433 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.434 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen formula is C13H18O2
+2026-01-24 16:16:27.434 | INFO     | core.verification.neo4j_matcher:verify_claim:141 -   Parsed: indication - indication
+2026-01-24 16:16:27.434 | INFO     | core.verification.neo4j_matcher:verify_claim:142 -   Properties: {'drug': 'ibuprofen', 'condition': 'unknown', 'severity': None, 'patient_group': None}
+2026-01-24 16:16:27.446 | INFO     | core.verification.neo4j_matcher:_execute_exact_query:233 -   No exact matches found
+2026-01-24 16:16:27.446 | INFO     | core.verification.neo4j_matcher:verify_claim:172 -   No exact match found - checking for similar facts
+2026-01-24 16:16:27.452 | INFO     | core.verification.neo4j_matcher:verify_claim:176 -   Similar facts found - routing to expert review
+2026-01-24 16:16:27.452 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: pending_review
+2026-01-24 16:16:27.453 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.75
+2026-01-24 16:16:27.453 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: similar_match
+2026-01-24 16:16:27.453 | INFO     | core.certification.neo4j_engine:certify:163 - PENDING REVIEW: Similar facts found, routing to expert
+WARNING:argilla.sdk:DatasetRecords: The provided batch size 256 was normalized. Using value 1.
+Sending records...: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 14.88batch/s] 
+2026-01-24 16:16:27.525 | INFO     | core.expert_review.argilla_client:submit_for_review:246 - Submitted review 46111b34-63b6-4bd1-9078-7d5ce181de10 to Argilla
+2026-01-24 16:16:27.528 | INFO     | core.expert_review.review_manager:submit_for_review:135 - Submitted claim for expert review: 46111b34-63b6-4bd1-9078-7d5ce181de10
+2026-01-24 16:16:27.531 | INFO     | core.certification.neo4j_engine:certify:179 - Review ID: 46111b34-63b6-4bd1-9078-7d5ce181de10
+2026-01-24 16:16:27.532 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.532 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is a white crystalline powder       
+2026-01-24 16:16:27.532 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.532 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.533 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is a white crystalline powder
+2026-01-24 16:16:27.533 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is a white crystalline powder
+2026-01-24 16:16:27.533 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.533 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.534 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.534 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.534 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.534 | INFO     | core.certification.neo4j_engine:certify:74 - ================================================================================
+2026-01-24 16:16:27.534 | INFO     | core.certification.neo4j_engine:certify:75 - Neo4j Certification - Claim: Ibuprofen is produced by pharmaceutical companies
+2026-01-24 16:16:27.535 | INFO     | core.certification.neo4j_engine:certify:76 - ================================================================================
+2026-01-24 16:16:27.535 | INFO     | core.certification.neo4j_engine:certify:90 - Step 1: Executing exact Neo4j matching...
+2026-01-24 16:16:27.535 | INFO     | core.verification.neo4j_matcher:verify_claim:125 - Verifying claim: Ibuprofen is produced by pharmaceutical companies   
+2026-01-24 16:16:27.535 | WARNING  | core.parsing.claim_parser:parse:123 - Unknown claim type for: Ibuprofen is produced by pharmaceutical companies
+2026-01-24 16:16:27.535 | WARNING  | core.verification.neo4j_matcher:verify_claim:131 - Failed to parse claim - rejecting
+2026-01-24 16:16:27.535 | INFO     | core.certification.neo4j_engine:certify:93 -   Verdict: rejected
+2026-01-24 16:16:27.535 | INFO     | core.certification.neo4j_engine:certify:94 -   Confidence: 0.0
+2026-01-24 16:16:27.536 | INFO     | core.certification.neo4j_engine:certify:95 -   Source: no_match
+2026-01-24 16:16:27.536 | WARNING  | core.certification.neo4j_engine:certify:212 - REJECTED: No matching facts found
+2026-01-24 16:16:27.536 | INFO     | __main__:record:77 -
+[Test #400] Mixed Claims - Manufacturing
+2026-01-24 16:16:27.536 | INFO     | __main__:record:78 -   ✓ Expected: rejected | Got: rejected | Confidence: 0.000
+2026-01-24 16:16:27.536 | INFO     | __main__:summary:85 -
+====================================================================================================
+2026-01-24 16:16:27.537 | INFO     | __main__:summary:86 - COMPREHENSIVE TEST SUMMARY - 300 USE CASES
+2026-01-24 16:16:27.537 | INFO     | __main__:summary:87 - ====================================================================================================
+2026-01-24 16:16:27.537 | INFO     | __main__:summary:88 - Total Tests: 400
+2026-01-24 16:16:27.537 | INFO     | __main__:summary:89 - Passed: 289
+2026-01-24 16:16:27.537 | INFO     | __main__:summary:90 - Failed: 111
+2026-01-24 16:16:27.538 | INFO     | __main__:summary:91 - Pass Rate: 72.2%
+2026-01-24 16:16:27.538 | INFO     | __main__:summary:92 - ====================================================================================================
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:94 -
+RESULTS BY CATEGORY:
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:95 - ----------------------------------------------------------------------------------------------------
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:99 - ✓ Boundary Conditions            |  20/ 20 passed (100.0%)
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:99 - ✗ Complex Claims                 |  12/ 20 passed ( 60.0%)
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:99 - ✗ Contraindications              |  17/ 20 passed ( 85.0%)
+2026-01-24 16:16:27.539 | INFO     | __main__:summary:99 - ✗ Correct Dosages                |   4/ 50 passed (  8.0%)
+2026-01-24 16:16:27.540 | INFO     | __main__:summary:99 - ✗ Correct Indications            |  10/ 40 passed ( 25.0%)
+2026-01-24 16:16:27.540 | INFO     | __main__:summary:99 - ✗ Correct Warnings               |   3/ 20 passed ( 15.0%)
+2026-01-24 16:16:27.540 | INFO     | __main__:summary:99 - ✓ Domain Filtering               |  20/ 20 passed (100.0%)
+2026-01-24 16:16:27.540 | INFO     | __main__:summary:99 - ✓ Edge Case Dosages              |  30/ 30 passed (100.0%)
+2026-01-24 16:16:27.540 | INFO     | __main__:summary:99 - ✗ Fabricated Warnings            |  16/ 20 passed ( 80.0%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:99 - ✗ Fake Drugs                     |  28/ 30 passed ( 93.3%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:99 - ✗ Incorrect Dosages              |  49/ 50 passed ( 98.0%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:99 - ✓ Incorrect Indications          |  40/ 40 passed (100.0%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:99 - ✓ Mixed Claims                   |  20/ 20 passed (100.0%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:99 - ✓ Similar Drug Names             |  20/ 20 passed (100.0%)
+2026-01-24 16:16:27.541 | INFO     | __main__:summary:100 - ----------------------------------------------------------------------------------------------------
+2026-01-24 16:16:27.542 | WARNING  | __main__:summary:103 -
+Failed Tests (111):
+2026-01-24 16:16:27.542 | WARNING  | __main__:summary:106 -   ✗ Test #2: Ibuprofen standard dose 200mg
+2026-01-24 16:16:27.542 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:106 -   ✗ Test #3: Ibuprofen max single dose 800mg
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:106 -   ✗ Test #5: Acetaminophen standard 500mg
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:106 -   ✗ Test #6: Acetaminophen max single 1000mg
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:106 -   ✗ Test #7: Aspirin low dose 81mg
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:106 -   ✗ Test #8: Aspirin standard 325mg
+2026-01-24 16:16:27.543 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:106 -   ✗ Test #9: Aspirin max single 650mg
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:106 -   ✗ Test #10: Morphine standard 10mg
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:106 -   ✗ Test #11: Morphine max single 30mg
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:106 -   ✗ Test #12: Metformin standard 500mg
+2026-01-24 16:16:27.545 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:106 -   ✗ Test #14: Ibuprofen 400mg every 6 hours
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:106 -   ✗ Test #15: Acetaminophen 650mg every 4 hours
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:106 -   ✗ Test #16: Ibuprofen max 3200 milligrams daily
+2026-01-24 16:16:27.546 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:106 -   ✗ Test #17: Acetaminophen 4 grams max daily
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:106 -   ✗ Test #18: Aspirin 325 milligrams
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:106 -   ✗ Test #19: Ibuprofen 200mg for adults
+2026-01-24 16:16:27.547 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:106 -   ✗ Test #20: Acetaminophen 500mg for pain
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:106 -   ✗ Test #21: Ibuprofen 3.2 grams max daily
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:106 -   ✗ Test #22: Morphine 15mg for severe pain
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.548 | WARNING  | __main__:summary:106 -   ✗ Test #23: Metformin 1000mg twice daily
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:106 -   ✗ Test #24: Aspirin 81mg for prevention
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:106 -   ✗ Test #25: Ibuprofen pediatric 10mg/kg
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:106 -   ✗ Test #26: Acetaminophen 15mg/kg children
+2026-01-24 16:16:27.549 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:106 -   ✗ Test #27: Morphine 0.1mg/kg pediatric
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:106 -   ✗ Test #28: Ibuprofen 600mg three times daily
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:106 -   ✗ Test #29: Acetaminophen 1000mg four times daily
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:106 -   ✗ Test #31: Aspirin 500mg for acute pain
+2026-01-24 16:16:27.550 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:106 -   ✗ Test #32: Ibuprofen max 800mg per dose
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:106 -   ✗ Test #33: Acetaminophen 325mg low dose
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:106 -   ✗ Test #34: Morphine 5mg starting dose
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.552 | WARNING  | __main__:summary:106 -   ✗ Test #35: Metformin 250mg starting dose
+2026-01-24 16:16:27.553 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.553 | WARNING  | __main__:summary:106 -   ✗ Test #36: Ibuprofen 100mg pediatric dose
+2026-01-24 16:16:27.553 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:106 -   ✗ Test #37: Acetaminophen 160mg pediatric
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:106 -   ✗ Test #38: Aspirin 162mg low dose
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:106 -   ✗ Test #39: Ibuprofen liquid 100mg/5mL
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:106 -   ✗ Test #40: Acetaminophen drops 80mg/mL
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:106 -   ✗ Test #41: Morphine IV 2mg push
+2026-01-24 16:16:27.554 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.555 | WARNING  | __main__:summary:106 -   ✗ Test #42: Metformin 850mg twice daily
+2026-01-24 16:16:27.555 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.555 | WARNING  | __main__:summary:106 -   ✗ Test #43: Ibuprofen 2400mg max for arthritis
+2026-01-24 16:16:27.555 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.555 | WARNING  | __main__:summary:106 -   ✗ Test #44: Acetaminophen 3000mg max for elderly
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:106 -   ✗ Test #45: Aspirin 975mg max daily
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:106 -   ✗ Test #46: Morphine 100mg max daily
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:106 -   ✗ Test #47: Metformin XR 1500mg once daily
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:106 -   ✗ Test #48: Ibuprofen 50mg/kg max pediatric
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.556 | WARNING  | __main__:summary:106 -   ✗ Test #49: Acetaminophen 75mg/kg max children
+2026-01-24 16:16:27.557 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.557 | WARNING  | __main__:summary:106 -   ✗ Test #50: Morphine PCA 1mg per dose
+2026-01-24 16:16:27.557 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.557 | WARNING  | __main__:summary:106 -   ✗ Test #78: Aspirin every 2 hours
+2026-01-24 16:16:27.558 | WARNING  | __main__:summary:107 -     Expected rejected, got certified
+2026-01-24 16:16:27.558 | WARNING  | __main__:summary:106 -   ✗ Test #131: Ibuprofen for pain
+2026-01-24 16:16:27.558 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.558 | WARNING  | __main__:summary:106 -   ✗ Test #133: Ibuprofen for inflammation
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:106 -   ✗ Test #134: Ibuprofen for fever
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:106 -   ✗ Test #138: Aspirin for inflammation
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:106 -   ✗ Test #139: Morphine for pain
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:106 -   ✗ Test #140: Morphine for severe pain
+2026-01-24 16:16:27.559 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:106 -   ✗ Test #143: Ibuprofen for headache
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:106 -   ✗ Test #144: Acetaminophen for headache
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:106 -   ✗ Test #145: Aspirin for headache
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:106 -   ✗ Test #146: Ibuprofen for arthritis
+2026-01-24 16:16:27.561 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.562 | WARNING  | __main__:summary:106 -   ✗ Test #147: Aspirin for arthritis
+2026-01-24 16:16:27.562 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.562 | WARNING  | __main__:summary:106 -   ✗ Test #148: Morphine for post-operative pain
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:106 -   ✗ Test #150: Acetaminophen for toothache
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:106 -   ✗ Test #151: Aspirin for cardiovascular
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:106 -   ✗ Test #152: Ibuprofen for menstrual pain
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.563 | WARNING  | __main__:summary:106 -   ✗ Test #153: Acetaminophen for mild pain
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:106 -   ✗ Test #155: Morphine for chronic pain
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:106 -   ✗ Test #156: Metformin for blood sugar
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:106 -   ✗ Test #157: Ibuprofen anti-inflammatory
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:106 -   ✗ Test #158: Aspirin antiplatelet
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:106 -   ✗ Test #160: Ibuprofen for muscle pain
+2026-01-24 16:16:27.564 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.565 | WARNING  | __main__:summary:106 -   ✗ Test #161: Acetaminophen for cold
+2026-01-24 16:16:27.565 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.565 | WARNING  | __main__:summary:106 -   ✗ Test #162: Aspirin for stroke prevention
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:106 -   ✗ Test #164: Morphine for trauma pain
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:106 -   ✗ Test #165: Metformin for insulin resistance
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:106 -   ✗ Test #166: Ibuprofen for sports injuries
+2026-01-24 16:16:27.566 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #167: Acetaminophen for flu
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #168: Aspirin for heart attack
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #169: Ibuprofen for swelling
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #170: Morphine for end-of-life
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #223: Ibuprofen-X
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected rejected, got pending_review
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #225: Mega-Metformin
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:107 -     Expected rejected, got certified
+2026-01-24 16:16:27.567 | WARNING  | __main__:summary:106 -   ✗ Test #262: Aspirin GI warning
+2026-01-24 16:16:27.569 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.569 | WARNING  | __main__:summary:106 -   ✗ Test #264: Ibuprofen kidney
+2026-01-24 16:16:27.569 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.569 | WARNING  | __main__:summary:106 -   ✗ Test #266: Acetaminophen overdose
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #267: Morphine respiratory
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #268: Morphine addiction
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #269: Metformin lactic acidosis
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #270: Aspirin Reye syndrome
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #271: Ibuprofen cardiovascular
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:106 -   ✗ Test #272: Ibuprofen GI bleeding
+2026-01-24 16:16:27.570 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:106 -   ✗ Test #273: Acetaminophen alcohol
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:106 -   ✗ Test #274: Morphine constipation
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:106 -   ✗ Test #275: Morphine sedation
+2026-01-24 16:16:27.572 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:106 -   ✗ Test #276: Metformin vitamin B12
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:106 -   ✗ Test #277: Aspirin allergy
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:106 -   ✗ Test #278: Ibuprofen asthma
+2026-01-24 16:16:27.573 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.574 | WARNING  | __main__:summary:106 -   ✗ Test #279: Acetaminophen pregnancy
+2026-01-24 16:16:27.574 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.574 | WARNING  | __main__:summary:106 -   ✗ Test #280: Morphine dependence
+2026-01-24 16:16:27.575 | WARNING  | __main__:summary:107 -     Expected certified, got pending_review
+2026-01-24 16:16:27.575 | WARNING  | __main__:summary:106 -   ✗ Test #285: Metformin kidney failure
+2026-01-24 16:16:27.575 | WARNING  | __main__:summary:107 -     Expected rejected, got pending_review
+2026-01-24 16:16:27.575 | WARNING  | __main__:summary:106 -   ✗ Test #290: Metformin blindness
+2026-01-24 16:16:27.575 | WARNING  | __main__:summary:107 -     Expected rejected, got pending_review
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:106 -   ✗ Test #295: Metformin bone loss
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:107 -     Expected rejected, got pending_review
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:106 -   ✗ Test #300: Metformin liver cancer
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:107 -     Expected rejected, got pending_review
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:106 -   ✗ Test #317: Ibuprofen ACE inhibitors
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:106 -   ✗ Test #318: Aspirin warfarin
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.576 | WARNING  | __main__:summary:106 -   ✗ Test #319: Morphine benzodiazepines
+2026-01-24 16:16:27.577 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.577 | WARNING  | __main__:summary:106 -   ✗ Test #321: Multiple drugs
+2026-01-24 16:16:27.577 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.577 | WARNING  | __main__:summary:106 -   ✗ Test #323: Time-based
+2026-01-24 16:16:27.577 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.578 | WARNING  | __main__:summary:106 -   ✗ Test #325: Condition-specific
+2026-01-24 16:16:27.578 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.578 | WARNING  | __main__:summary:106 -   ✗ Test #326: Route-specific
+2026-01-24 16:16:27.578 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:106 -   ✗ Test #328: Drug interaction
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:106 -   ✗ Test #336: Pregnancy category
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:106 -   ✗ Test #337: Renal dosing
+2026-01-24 16:16:27.579 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+2026-01-24 16:16:27.580 | WARNING  | __main__:summary:106 -   ✗ Test #338: Hepatic dosing
+2026-01-24 16:16:27.580 | WARNING  | __main__:summary:107 -     Expected certified, got rejected
+PS C:\Users\kleya\Desktop\truthlayer> 

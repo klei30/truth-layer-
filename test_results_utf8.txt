@@ -1,0 +1,66 @@
+﻿python : 2026-01-20 12:14:30.140 | INFO     | 
+__main__:<module>:115 - TruthLayer E2E Verification Script
+At line:1 char:1
++ python test_e2e_deep.py > test_results.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-01-20 12:1...f 
+   ication Script:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-01-20 12:14:30.140 | INFO     | __main__:test_health:15 - 
+Testing health endpoint...
+2026-01-20 12:14:32.886 | INFO     | __main__:test_health:18 - 
+Status: 200
+2026-01-20 12:14:32.886 | INFO     | __main__:test_health:20 - 
+Response: {
+  "status": "healthy",
+  "version": "1.0.0",
+  "database": "connected",
+  "timestamp": "2026-01-20T11:14:32.883755"
+}
+2026-01-20 12:14:32.886 | INFO     | 
+__main__:test_full_certification_flow:28 - Starting Full System 
+Certification Test...
+2026-01-20 12:14:36.296 | INFO     | 
+__main__:test_full_certification_flow:47 - API Response Status: 
+200
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:54 - 
+==================================================
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:55 - VERDICT: 
+pending_review
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:56 - CONFIDENCE: 0.3272
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:57 - ENTITY GROUNDING 
+(EG): 0.5
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:58 - RELATION PRESERVATION 
+(RP): 0.0
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:59 - RISK LEVEL: high
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:60 - LATENCY: 3.41s
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:61 - 
+==================================================
+2026-01-20 12:14:36.297 | SUCCESS  | 
+__main__:test_full_certification_flow:68 - \u2705 HalluGraph 
+Engine Active and Reporting
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_full_certification_flow:72 - Found 5 evidence items
+2026-01-20 12:14:36.297 | INFO     | 
+__main__:test_batch_certification:86 - 
+Testing Batch Certification...
+2026-01-20 12:14:39.879 | INFO     | 
+__main__:test_batch_certification:105 - Batch processed 3 claims
+2026-01-20 12:14:39.879 | INFO     | 
+__main__:test_batch_certification:107 -   - Claim C1: certified 
+(Conf: 0.79)
+2026-01-20 12:14:39.879 | INFO     | 
+__main__:test_batch_certification:107 -   - Claim C2: 
+pending_review (Conf: 0.36)
+2026-01-20 12:14:39.879 | INFO     | 
+__main__:test_batch_certification:107 -   - Claim C3: 
+pending_review (Conf: 0.15)

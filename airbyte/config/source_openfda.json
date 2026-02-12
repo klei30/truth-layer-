@@ -1,0 +1,73 @@
+{
+  "sourceDefinitionId": "24801896-e6e0-4e3c-a881-df5312e6d0c2",
+  "sourceName": "OpenFDA Drug Labels",
+  "workspaceId": "truthlayer",
+  "configuration": {
+    "url_base": "https://api.fda.gov",
+    "method": "GET",
+    "path": "/drug/label.json",
+    "request_parameters": {
+      "limit": "100",
+      "search": "openfda.generic_name.exact:*"
+    },
+    "rate_limit": 240,
+    "rate_limit_period": "60",
+    "pagination": {
+      "type": "cursor",
+      "cursor_field": "offset",
+      "page_size": 100
+    },
+    "headers": {
+      "User-Agent": "TruthLayer/1.0.0",
+      "Accept": "application/json"
+    },
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_multiplier": 2,
+      "initial_wait": 1000
+    }
+  },
+  "streams": [
+    {
+      "stream": {
+        "name": "drug_labels",
+        "namespace": "fda",
+        "jsonSchema": {
+          "type": "object",
+          "properties": {
+            "fact_id": {
+              "type": "string",
+              "primary_key": true
+            },
+            "statement": {
+              "type": "string"
+            },
+            "drug_name": {
+              "type": "string"
+            },
+            "category": {
+              "type": "string"
+            },
+            "source": {
+              "type": "string"
+            },
+            "source_version": {
+              "type": "string"
+            },
+            "ingestion_source": {
+              "type": "string",
+              "default": "airbyte"
+            },
+            "ingested_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "dataset_version": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

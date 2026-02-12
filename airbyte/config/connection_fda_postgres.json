@@ -1,0 +1,46 @@
+{
+  "connectionId": "truthlayer-fda-postgres-connection",
+  "sourceId": "openfda-drug-labels",
+  "destinationId": "postgresql-facts",
+  "connectionName": "FDA to PostgreSQL Facts",
+  "workspaceId": "truthlayer",
+  "schedule": {
+    "scheduleType": "basic",
+    "units": 24,
+    "timeUnit": "hours"
+  },
+  "syncCatalog": {
+    "streams": [
+      {
+        "stream": {
+          "name": "drug_labels",
+          "namespace": "fda",
+          "jsonSchema": {
+            "type": "object",
+            "properties": {
+              "fact_id": {"type": "string"},
+              "statement": {"type": "string"},
+              "drug_name": {"type": "string"},
+              "category": {"type": "string"},
+              "source": {"type": "string"},
+              "source_version": {"type": "string"},
+              "ingestion_source": {"type": "string"},
+              "ingested_at": {"type": "string", "format": "date-time"},
+              "dataset_version": {"type": "string"}
+            }
+          }
+        },
+        "config": {
+          "destinationSyncMode": "overwrite",
+          "syncMode": "full_refresh",
+          "cursorField": [],
+          "primaryKey": [["fact_id"]],
+          "aliasName": "drug_labels",
+          "selected": true
+        }
+      }
+    ]
+  },
+  "status": "active",
+  "operations": []
+}
